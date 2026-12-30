@@ -1,0 +1,11 @@
+body { margin: 0 auto; padding: 1rem; max-width: 72rem; overflow-wrap: anywhere; line-height: 1.5; }
+nav { font: 1rem/2 system-ui, sans-serif; border-bottom: 1px solid #777; margin-bottom: 1.5rem; }
+img, video, iframe { max-width: 100%; }
+img, video { height: auto; }
+pre { white-space: pre-wrap; }
+table { max-width: 100%; }
+@media (max-width: 760px) {
+  table { display: block; overflow-x: auto; }
+  td { min-width: 6rem; }
+  font[size="+4"], font[size="7"], font[size="6"] { font-size: 1.65rem; }
+}

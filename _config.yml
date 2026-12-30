@@ -1,4 +1,5 @@
-theme: jekyll-theme-modernist
+plugins:
+  - jekyll-seo-tag
 title: "Min Tang's Home Page"
 description: "Professor, College of Artificial Intelligence, Zhejiang University"
-show_downloads: false
+lang: en
