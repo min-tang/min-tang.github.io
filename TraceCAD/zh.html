@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceCAD: Trace-Guided Repair for Agentic CAD Generation | AAAI 2027</title>
+<meta name="description" content="一处建模操作出错，智能体怎样修好它，同时保留已经正确的特征？">
+<link rel="stylesheet" href="../Data/files/style.css">
+</head>
+<body>
+<main>
+<nav><a href="../Data/home-ch.html">中文主页</a>
+<a href="../Data/projects.html">研究项目</a>
+<a href="index.html">English</a></nav>
+<p>AAAI 2027 · Main Track · #30674</p>
+<h1 lang="en">TraceCAD: Trace-Guided Repair for Agentic CAD Generation</h1>
+<p>Fengxiao Fan*, Jingzhe Ni*, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, Min Tang, Peng Du†</p>
+<p><small>浙江大学 · * 共同第一作者 · † 通讯作者</small></p>
+<nav><a href="https://arxiv.org/pdf/2608.03062">论文 (PDF)</a>
+<a href="../Data/TraceCAD-AAAI27-Poster-A0.pdf">会议海报 (PDF, 5.4 MB)</a></nav>
+<p><strong>一处建模操作出错，智能体怎样修好它，同时保留已经正确的特征？</strong></p>
+<img src="motor.png" width="722" height="404" alt="减速电机的箱体上，两个圆圈分别标出顶部和侧面互不接触的螺塞">
+<h2>减速电机为什么没能生成？</h2>
+<p>在 12 个建模步骤中的第 10 步，程序试图把减速箱顶部和侧面的两个螺塞合并成一个实体。两个螺塞互不接触，几何内核自然返回了两个实体。第一次修改没有改到出错的步骤。第二次修改让两个螺塞的四个组成部分保持独立，等到总装时再通过箱体将它们连成一体。修改后，全部 12 步顺利执行，模型通过了视觉检查，并成功导出 STEP 和 STL 文件。</p>
+<h2>TraceCAD 如何确定修改范围？</h2>
+<p>StepTrace 把用户要求的每个特征与生成它的建模操作、执行日志和视觉检查结果关联起来。智能体在每次重试时都能查阅这些记录，定位可能出错的步骤，再根据操作之间的依赖关系限定修改范围。</p>
+<p>TraceCAD 会运行符合格式要求的候选程序。如果修改导致建模失败，或破坏了已经验证的特征，就放弃该方案。通过验证的修复方法可以在类似问题中复用，后续使用的成败会影响它的推荐顺序。</p>
+<h2>在 DeepCAD 衍生模型上的实验结果</h2>
+<ul>
+<li><strong>局部修复（200 个模型）。</strong>加入局部搜索后，每个任务平均调用代码智能体的次数从 3.0 次降至 1.5 次。几何退化得分从 0.7296 降至 0.3456，表明修复时误删正确几何或误添错误几何的程度降低了。</li>
+<li><strong>修复经验复用（200 个模型）。</strong>预先载入从独立训练集学到的修复方法后，每个任务平均消耗的 token 从 10.36 万降至 7.03 万，减少 32%，平均耗时从 240.8 秒降至 177.7 秒。</li>
+<li><strong>从文本生成 CAD 模型（1,000 个模型）。</strong>从空的技能库开始，TraceCAD 生成模型与参考模型的平均交并比（IoU）为 0.3837，CADDesigner 为 0.3610。交并比越高，两个模型重叠的程度越高。</li>
+</ul>
+</main>
+</body>
+</html>

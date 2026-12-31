@@ -21,13 +21,14 @@ I work on solid modeling, collision detection and handling, cloth simulation, an
 ## News
 
 - **December 2026** — Our team's SimpleCADAPI received the 2026 CCF-CAD&CG open-source graphics software distinction.
-- **December 2026** — AAAI 2027 accepted our paper [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](https://arxiv.org/pdf/2608.03062).
+- **December 2026** — Our paper [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](https://arxiv.org/pdf/2608.03062) was accepted to the AAAI 2027 main track. [Project overview](TraceCAD/)
 - **October 2026** — I spoke at China Graphics in Xiamen about soft-body simulation and robotic manipulation.
 - **June 2026** — *Computer-Aided Design* accepted our paper on [gMidSurf](gMidSurf/).
 - **May 2026** — SIGGRAPH accepted [GCHD](GCHD/) for the journal track and [gCDT](gCDT/) for the conference track.
 
 ## Selected publications and projects
 
+- [TraceCAD](TraceCAD/) · Repairing CAD programs while preserving verified features. Local search halved coding agent calls in a 200-model study. *AAAI*, 2027. [Poster](Data/TraceCAD-AAAI27-Poster-A0.pdf)
 - [GCHD](GCHD/) · GPU-accelerated certified Hausdorff distance between triangle meshes. *ACM Transactions on Graphics*, 2026.
 - [gCDT](gCDT/) · Large-scale constrained Delaunay triangulation on the GPU. *SIGGRAPH*, 2026.
 - [MidSurfer](MidSurf/) · Mid-surface abstraction from variable thin-walled models. *Computer-Aided Design*, 2026.

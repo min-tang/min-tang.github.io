@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceCAD: Trace-Guided Repair for Agentic CAD Generation | AAAI 2027</title>
+<meta name="description" content="When one CAD operation fails, how can an agent fix it without breaking features that already work?">
+<link rel="stylesheet" href="../Data/files/style.css">
+</head>
+<body>
+<main>
+<nav><a href="../">Home</a>
+<a href="../Data/projects.html">Research projects</a>
+<a href="zh.html">中文</a></nav>
+<p>AAAI 2027 · Main Track · #30674</p>
+<h1 lang="en">TraceCAD: Trace-Guided Repair for Agentic CAD Generation</h1>
+<p>Fengxiao Fan*, Jingzhe Ni*, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, Min Tang, Peng Du†</p>
+<p><small>Zhejiang University · * Equal contribution · † Corresponding author</small></p>
+<nav><a href="https://arxiv.org/pdf/2608.03062">Paper (PDF)</a>
+<a href="../Data/TraceCAD-AAAI27-Poster-A0.pdf">AAAI poster (PDF, 5.4 MB)</a></nav>
+<p><strong>When one CAD operation fails, how can an agent fix it without breaking features that already work?</strong></p>
+<img src="motor.png" width="722" height="404" alt="Geared motor with separate top and side plugs highlighted on the gearbox housing">
+<h2>Why did the gearbox fail to build?</h2>
+<p>At step 10 of 12, the program tried to fuse the top and side plugs into a single solid. The plugs never touch, so the CAD kernel returned two solids. The first proposed edit missed the faulty step. The second kept the four plug components separate until final assembly, when the housing connected them. All 12 steps ran, the model passed visual inspection, and the agent exported STEP and STL files.</p>
+<h2>How TraceCAD chooses an edit</h2>
+<p>StepTrace links each requested feature to the operations that create it, execution logs and visual checks. This record persists across retries. The agent uses it to locate a likely fault and limits edits to the affected operations and their dependencies.</p>
+<p>TraceCAD runs each valid candidate and rejects changes that fail to build or damage previously verified features. It can reuse a successful repair on similar problems. Each subsequent success or failure changes the skill’s ranking.</p>
+<h2>Results on models derived from DeepCAD</h2>
+<ul>
+<li><strong>Local repair · 200 models.</strong> With local search, the average number of coding agent calls per task fell from 3.0 to 1.5. The geometric regression score fell from 0.7296 to 0.3456. Lower scores mean less correct geometry was removed or less incorrect geometry was added.</li>
+<li><strong>Skill reuse · 200 models.</strong> Starting with skills learned on a separate training set reduced mean token use by 32% (103.6K to 70.3K) and mean latency from 240.8 to 177.7 seconds per task.</li>
+<li><strong>Text-to-CAD · 1,000 models.</strong> Starting with an empty skill store, TraceCAD achieved a mean intersection over union (IoU) of 0.3837, compared with 0.3610 for CADDesigner. Higher IoU indicates greater overlap with the reference shape.</li>
+</ul>
+</main>
+</body>
+</html>
