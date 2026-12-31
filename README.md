@@ -21,6 +21,7 @@ I work on solid modeling, collision detection and handling, cloth simulation, an
 ## News
 
 - **December 2026** — Our team's SimpleCADAPI received the 2026 CCF-CAD&CG open-source graphics software distinction.
+- **December 2026** — AAAI 2027 accepted our paper [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](https://arxiv.org/pdf/2608.03062).
 - **October 2026** — I spoke at China Graphics in Xiamen about soft-body simulation and robotic manipulation.
 - **June 2026** — *Computer-Aided Design* accepted our paper on [gMidSurf](gMidSurf/).
 - **May 2026** — SIGGRAPH accepted [GCHD](GCHD/) for the journal track and [gCDT](gCDT/) for the conference track.
