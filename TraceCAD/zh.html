@@ -6,6 +6,7 @@
 <title>TraceCAD: Trace-Guided Repair for Agentic CAD Generation | AAAI 2027</title>
 <meta name="description" content="一处建模操作出错，智能体怎样修好它，同时保留已经正确的特征？">
 <link rel="stylesheet" href="../Data/files/style.css">
+<link rel="stylesheet" href="media.css">
 </head>
 <body>
 <main>
@@ -16,10 +17,26 @@
 <h1 lang="en">TraceCAD: Trace-Guided Repair for Agentic CAD Generation</h1>
 <p>Fengxiao Fan*, Jingzhe Ni*, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, Min Tang, Peng Du†</p>
 <p><small>浙江大学 · * 共同第一作者 · † 通讯作者</small></p>
-<nav><a href="https://arxiv.org/pdf/2608.03062">论文 (PDF)</a>
-<a href="../Data/TraceCAD-AAAI27-Poster-A0.pdf">会议海报 (PDF, 5.4 MB)</a></nav>
+<nav aria-label="项目资料">
+<a href="https://arxiv.org/pdf/2608.03062">论文 (PDF)</a>
+<a href="#video">观看视频 (1:32)</a>
+<a href="TraceCAD-AAAI27-Poster-A0.pdf">会议海报 (PDF, 5.4 MB)</a>
+</nav>
 <p><strong>一处建模操作出错，智能体怎样修好它，同时保留已经正确的特征？</strong></p>
-<img src="motor.png" width="722" height="404" alt="减速电机的箱体上，两个圆圈分别标出顶部和侧面互不接触的螺塞">
+<div class="media">
+  <div>
+    <video id="video" controls playsinline preload="none" poster="motor.png"
+           width="1280" height="720" aria-label="TraceCAD 减速电机修复演示">
+      <source src="TraceCAD.mp4" type="video/mp4">
+      <a href="TraceCAD.mp4">打开视频</a>
+    </video>
+    <a href="TraceCAD.mp4" download>下载视频 (MP4, 8.2 MB)</a>
+  </div>
+  <a class="poster" href="TraceCAD-AAAI27-Poster-A0.pdf">
+    <img src="poster.png" width="708" height="1000" alt="TraceCAD AAAI 2027 海报：减速箱修复过程与实验结果">
+    查看 A0 海报
+  </a>
+</div>
 <h2>减速电机为什么没能生成？</h2>
 <p>在 12 个建模步骤中的第 10 步，程序试图把减速箱顶部和侧面的两个螺塞合并成一个实体。两个螺塞互不接触，几何内核自然返回了两个实体。第一次修改没有改到出错的步骤。第二次修改让两个螺塞的四个组成部分保持独立，等到总装时再通过箱体将它们连成一体。修改后，全部 12 步顺利执行，模型通过了视觉检查，并成功导出 STEP 和 STL 文件。</p>
 <h2>TraceCAD 如何确定修改范围？</h2>

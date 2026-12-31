@@ -28,7 +28,7 @@ I work on solid modeling, collision detection and handling, cloth simulation, an
 
 ## Selected publications and projects
 
-- [TraceCAD](TraceCAD/) · Repairing CAD programs while preserving verified features. Local search halved coding agent calls in a 200-model study. *AAAI*, 2027. [Poster](Data/TraceCAD-AAAI27-Poster-A0.pdf)
+- [TraceCAD](TraceCAD/) · Repairing CAD programs while preserving verified features. Local search halved coding agent calls in a 200-model study. *AAAI*, 2027. [Video](TraceCAD/#video) · [Poster](TraceCAD/TraceCAD-AAAI27-Poster-A0.pdf)
 - [GCHD](GCHD/) · GPU-accelerated certified Hausdorff distance between triangle meshes. *ACM Transactions on Graphics*, 2026.
 - [gCDT](gCDT/) · Large-scale constrained Delaunay triangulation on the GPU. *SIGGRAPH*, 2026.
 - [MidSurfer](MidSurf/) · Mid-surface abstraction from variable thin-walled models. *Computer-Aided Design*, 2026.

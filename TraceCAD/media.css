@@ -1,0 +1,21 @@
+.media {
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+.media video, .poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: .45rem;
+  border-radius: .35rem;
+  background: #0b2339;
+}
+.media video { aspect-ratio: 16 / 9; }
+.poster img { box-shadow: 0 0 0 1px #dae4ec; }
+@media (max-width: 660px) {
+  .media { grid-template-columns: minmax(0, 1fr); }
+  .poster { display: flex; align-items: center; gap: 1rem; }
+  .poster img { width: 5rem; margin: 0; }
+}

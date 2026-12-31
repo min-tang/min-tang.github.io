@@ -6,6 +6,7 @@
 <title>TraceCAD: Trace-Guided Repair for Agentic CAD Generation | AAAI 2027</title>
 <meta name="description" content="When one CAD operation fails, how can an agent fix it without breaking features that already work?">
 <link rel="stylesheet" href="../Data/files/style.css">
+<link rel="stylesheet" href="media.css">
 </head>
 <body>
 <main>
@@ -16,10 +17,26 @@
 <h1 lang="en">TraceCAD: Trace-Guided Repair for Agentic CAD Generation</h1>
 <p>Fengxiao Fan*, Jingzhe Ni*, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, Min Tang, Peng Du†</p>
 <p><small>Zhejiang University · * Equal contribution · † Corresponding author</small></p>
-<nav><a href="https://arxiv.org/pdf/2608.03062">Paper (PDF)</a>
-<a href="../Data/TraceCAD-AAAI27-Poster-A0.pdf">AAAI poster (PDF, 5.4 MB)</a></nav>
+<nav aria-label="Project resources">
+<a href="https://arxiv.org/pdf/2608.03062">Paper (PDF)</a>
+<a href="#video">Watch video (1:32)</a>
+<a href="TraceCAD-AAAI27-Poster-A0.pdf">AAAI poster (PDF, 5.4 MB)</a>
+</nav>
 <p><strong>When one CAD operation fails, how can an agent fix it without breaking features that already work?</strong></p>
-<img src="motor.png" width="722" height="404" alt="Geared motor with separate top and side plugs highlighted on the gearbox housing">
+<div class="media">
+  <div>
+    <video id="video" controls playsinline preload="none" poster="motor.png"
+           width="1280" height="720" aria-label="TraceCAD geared motor repair demonstration">
+      <source src="TraceCAD.mp4" type="video/mp4">
+      <a href="TraceCAD.mp4">Open video</a>
+    </video>
+    <a href="TraceCAD.mp4" download>Download video (MP4, 8.2 MB)</a>
+  </div>
+  <a class="poster" href="TraceCAD-AAAI27-Poster-A0.pdf">
+    <img src="poster.png" width="708" height="1000" alt="TraceCAD at AAAI 2027: gearbox repair and benchmark results">
+    View A0 poster
+  </a>
+</div>
 <h2>Why did the gearbox fail to build?</h2>
 <p>At step 10 of 12, the program tried to fuse the top and side plugs into a single solid. The plugs never touch, so the CAD kernel returned two solids. The first proposed edit missed the faulty step. The second kept the four plug components separate until final assembly, when the housing connected them. All 12 steps ran, the model passed visual inspection, and the agent exported STEP and STL files.</p>
 <h2>How TraceCAD chooses an edit</h2>
