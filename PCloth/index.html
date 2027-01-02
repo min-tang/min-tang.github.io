@@ -9,7 +9,7 @@ using Dynamic Matrix Assembly and Pipelined Implicit Integrators
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>P-Cloth 将布料仿真分配到多块 GPU 上，通过动态组装系统矩阵和流水线式隐式积分，加快高分辨率布料的交互仿真。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>多层服装的网格越细，求解布料运动方程和处理碰撞的开销就越大。P-Cloth 将矩阵组装和隐式时间积分分配到多块 GPU 上，并用空间哈希筛选碰撞。在论文图 1 的四组服装测试中，网格规模约为 57 万至 165 万个三角形，多 GPU 工作站每秒可模拟 2～8 帧。</p><p>细网格不仅增加计算量，还可能超出单块显卡的显存容量。研究在配有 4 块和 8 块 GPU 的工作站上测试了计算与存储的分配方式。论文图 1 中展示的服装包括长裙和和服，局部放大图显示了折叠和细小褶皱。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems
@@ -31,16 +31,10 @@ China</font></i></p>
 <p align="center"><font face="verdana,sans-serif">&nbsp;</font>
 <a href="./files/pcloth.png" title="Open original image"><img border="0" src="./files/pcloth.webp" width="1620" height="540" alt="Multi-GPU cloth simulation examples"></a></p><p>
 <font face="verdana,sans-serif"><i><b>Benchmarks: </b></i>  
-Benchmarks: Our novel GPU-based collision handling algorithm is used to simulate complex
-cloth with irregular shape and multiple layers at 2−8fps on an NVIDIA GeForce GTX 1080.
-We observe 7−10X speedup over prior algorithms. 
-Fast Simulation on Complex Benchmarks: Our novel multi-GPU based cloth simulation algorithm
- can simulate complex cloth meshes ((a) Miku with1.33M triangles, (b) Kneel with1.65M triangles, 
-(c) Kimono with 1M triangles and (d) Zoey with 569K triangles) with irregular shapes and multiple
-layers at 2-8fps on workstations with multiple NVIDIA GPUs. We observe up to 8.23X speedups on
- 8 GPUs. Ours is the first approach that can performalmost interactive complex cloth simulation 
-with wrinkles, friction and folds on commodity workstations. We highlight the areas with detailed
- wrinkles.
+The four garments are Miku (1.33 million triangles), Kneel (1.65 million),
+Kimono (1 million), and Zoey (569,000). P-Cloth simulated these multilayer garments
+at 2–8 frames per second on workstations with multiple NVIDIA GPUs.
+The insets show fine wrinkles and folds.
 </font>
 <font face="verdana,sans-serif">
 </font></p><p><font face="verdana,sans-serif"><font color="#ffffff" size="5" face="Verdana"><b>Abstract</b></font>
@@ -83,21 +77,23 @@ For password, write to tang_m@zju.edu.cn, with title "P-Cloth 0.1 password", ple
 <p>
 </font><font face="verdana,sans-serif"> 
 </font></font><font face="Verdana" color="#ffffff"></font></p><p><font face="Verdana" color="#ffffff">
-Cheng Li, Min Tang, Ruofeng Tong, Ming Cai, Jieyi Zhao, Dinesh Manocha, P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators, ACM Transactions on Graphics, 39(6), Article 108 (December 2020), 15 pages (Proc. of ACM SIGGRAPH Asia), 2020.</font><font face="verdana,sans-serif">
+Cheng Li, Min Tang, Ruofeng Tong, Ming Cai, Jieyi Zhao, Dinesh Manocha, P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators, ACM Transactions on Graphics, 39(6), Article 180 (December 2020), 15 pages (Proc. of ACM SIGGRAPH Asia), 2020.</font><font face="verdana,sans-serif">
 </font></p><p><font face="verdana,sans-serif">&nbsp;&nbsp;&nbsp;@article{pcloth20,
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;author = {Li, Cheng and Tang, Min and Tong, Ruofeng and Cai, Ming and Zhao, Jieyi and Manocha, Dinesh},
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;title = {{P-Cloth}: Interactive Cloth Simulation on Multi-{GPU} Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators},
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;journal = {ACM Transaction on Graphics (Proceedings of SIGGRAPH Asia)},
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;title = {{P-Cloth}: Interactive Complex Cloth Simulation on Multi-{GPU} Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators},
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;journal = {ACM Transactions on Graphics},
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;volume = {39},
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;number = {6},
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pages = {180:1--15},
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;articleno = {180},
+<br>numpages = {15},
+<br>doi = {10.1145/3414685.3417763},
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;month = {December},
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;year = {2020},
 <br>&nbsp;&nbsp;}
 </font></p><h2><font face="verdana,sans-serif">&nbsp;</font></h2><font face="verdana,sans-serif">
 <h2>Related Links</h2> 
 
-<p><a href="../PCloth/">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

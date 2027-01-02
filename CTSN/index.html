@@ -8,7 +8,7 @@ CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stre
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>CTSN 利用双流蒙皮网络分别学习衣物的整体形变和局部褶皱，根据骨骼姿态预测服装的三维形状。方法也适用于非人形的骨骼角色。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>角色改变姿态时，衣物既会整体移动，也会产生局部褶皱。CTSN 采用双流蒙皮网络，分别从骨骼和网格学习这两类变化，预测相对于服装模板的形变。论文测试中，在 RTX 3090 上预测单个服装网格约需 7 毫秒，方法也适用于非人形骨骼角色。</p><p>例如，同一件外套随手臂抬起时，袖子的整体移动主要由骨骼驱动，而肘部褶皱还取决于局部网格。两条分支分别学习这两类变化，可以处理宽松或紧身服装，也适用于非人形骨骼角色。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network
@@ -88,7 +88,7 @@ accepted by Computational Visual Media (Proceedings of CVM 2023), 2023.
 
 <p><a href="../DCloth/index.html">D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network</a></p>
 <p><a href="../NCloth/index.html">N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks</a></p>
-<p><a href="../PCloth/index.html">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/index.html">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/index.html">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/index.html">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/index.html">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

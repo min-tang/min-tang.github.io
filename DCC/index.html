@@ -7,7 +7,7 @@ Accurate Self-Collision Detection Using Enhanced Dual-Cone Method
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>DCC 改进了基于法向锥的双锥检测方法，用于判断变形三角网格是否与自身相交。它既能检查某一时刻的状态，也能检测整个运动区间内的碰撞。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>检测网格自碰撞时，过早排除候选区域可能漏掉真实接触。DCC 联合使用法向锥和副法向锥，在包围体层次树中逐层判断。论文测试中，改进方法检出了所有自碰撞，并比对比的高层剔除方法更快。</p><p>离散检测回答某一时刻的网格是否相交，连续检测还要检查两个时刻之间是否发生过穿插。两类查询都能使用同一套分层筛选方法，只有无法排除的区域才需要继续检查。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">Accurate Self-Collision Detection Using Enhanced Dual-Cone Method</font></div>
 <h3>by

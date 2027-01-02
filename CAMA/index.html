@@ -9,7 +9,7 @@ CAMA: Contact-Aware Matrix Assembly with Unified Collision Handling for GPU-base
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>CAMA 针对高分辨率、多层布料的接触问题，在 GPU 上并行组装动力学系统矩阵，将接触信息纳入矩阵组装过程，统一处理布料仿真中的碰撞。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>多层布料相互接触时，求解运动方程还要考虑不断变化的接触力。CAMA 在 GPU 上并行组装系统矩阵，把接触力纳入隐式时间积分。论文测试的复杂场景包含 10 万至 30 万个三角形，每帧模拟耗时数秒。</p><p>在衣物的多个层面互相接触时，需要同时满足布料自身的动力学方程和接触条件。研究把接触力直接纳入当前时间步的求解，使矩阵组装与碰撞响应使用同一组接触信息。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">CAMA: Contact-Aware Matrix Assembly with Unified Collision Handling for GPU-based Cloth Simulation</font></div>
 <h3>by <a href="https://min-tang.github.io/">Min Tang</a><sup><font face="Verdana">1</font></sup><font face="verdana,sans-serif">, 

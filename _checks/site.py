@@ -1,5 +1,6 @@
 """Run python _checks/site.py from the repository root before publishing."""
 from collections import Counter
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 import posixpath
@@ -12,6 +13,26 @@ pages = sorted(p for p in files if p.endswith('.html'))
 ids = {}
 refs = []
 issues = []
+
+
+def check_publications(source):
+    seen = {}
+    for entry in re.finditer(r'<li\b[^>]*>(.*?)</li>', source, re.S):
+        line = source.count('\n', 0, entry.start()) + 1
+        citation, _, details = entry.group(1).partition('<details')
+        if details.count('class="intro"') != 1 or not re.search(
+            r'<p>[^<]*[\u4e00-\u9fff]', details
+        ):
+            issues.append(f'Data/papers.html:{line} expected one Chinese introduction')
+        # Ignore links and indexing notes, but keep venue, year and pages so
+        # conference and journal versions of a paper remain distinct.
+        citation = re.sub(r'<a\b.*?</a>', '', citation, flags=re.S)
+        citation = unescape(re.sub(r'<[^>]*>', '', citation))
+        citation = re.sub(r'\((?:ISTP|EI|SCI)收录\)', '', citation)
+        key = ' '.join(citation.casefold().split()).rstrip(' ·.')
+        if key in seen:
+            issues.append(f'Data/papers.html:{line} duplicate of line {seen[key]}')
+        seen[key] = line
 
 
 class Page(HTMLParser):
@@ -33,6 +54,8 @@ for page in pages + ['README.md']:
     parser = Page()
     parser.feed(source)
     parser.close()
+    if page == 'Data/papers.html':
+        check_publications(source)
     if page == 'README.md':
         refs.extend((page, page, url) for url in re.findall(r'\]\(([^)]+)\)', source))
     for anchor, count in Counter(ids[page]).items():
