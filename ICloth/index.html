@@ -8,7 +8,7 @@ I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulati
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>I-Cloth 利用碰撞响应求解器相邻迭代之间的时空连续性，增量更新需要处理的接触信息，减少 GPU 布料仿真中的重复计算。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>布料碰撞求解中，相邻两次迭代往往只有部分顶点发生明显变化。I-Cloth 跟踪这些顶点，利用空间哈希增量更新连续碰撞检测，再按碰撞区域消除穿插。论文在单块 GTX 1080 上模拟多层复杂服装，达到每秒 2～8 帧，比所比较的算法快约 7～10 倍。</p><p>每轮先检查运动轨迹，找出两次采样之间可能穿过彼此的布料片。再将相互影响的接触划分成碰撞区域，分别求解局部运动，避免对整件衣物重复执行相同的检测。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation
@@ -291,7 +291,7 @@ Min Tang, Tongtong Wang, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, I-Clot
 
 <h2><font face="verdana,sans-serif">&nbsp;</font></h2><font face="verdana,sans-serif">
 <h2>Related Links</h2> 
-<p><a href="../PCloth/">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

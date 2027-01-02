@@ -8,7 +8,7 @@ GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>GCHD 在 GPU 上用分支定界法计算两个三角网格之间的有向豪斯多夫距离。算法持续更新距离的上下界，即使两个模型非常接近，也能判断结果是否满足给定的误差要求。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>两个三角网格几乎重合时，如何确认从一个网格到另一个网格的最大偏差仍在容差内？GCHD 在 GPU 上用分支定界法逐步收紧有向豪斯多夫距离的上下界，直到达到指定精度。在论文图 1 的近重合模型测试中，同一容差下，直接移植到 GPU 的基线方法耗时 174 毫秒，GCHD 耗时 14 毫秒。</p><p>这里的距离有方向性。以网格 A 为起点，先求 A 上每个点到网格 B 的最短距离，再取这些距离的最大值。算法以 A 的包围盒对角线长度为尺度衡量误差，方便为不同大小的模型指定相对容差。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes

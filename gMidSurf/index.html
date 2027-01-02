@@ -8,7 +8,7 @@ gMidSurf: Hierarchical GPU-based Mid-surface Abstraction for Thin-walled CAD Mod
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>gMidSurf 在 GPU 上并行处理薄壁 CAD 模型中面提取的两个关键步骤：壁面配对和中点生成。算法依次检查法向、重叠范围和距离，逐层淘汰不合适的候选面。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>薄壁零件做有限元分析时，常用位于内外壁之间的中面代替实体。复杂零件的壁面很多，逐对检查十分耗时。为加速中面提取，gMidSurf 在 GPU 上依次按法向、重叠范围和距离筛选候选壁面，再并行生成中点。在论文的实际模型测试中，候选搜索空间缩小到原来的 1/10～1/100；使用一块 RTX 5090D，完整流程相对所比较的方法加速了 5～15 倍。</p><p>壁面配对后，还要找到与两侧壁面等距的位置。算法先并行扩展距离搜索范围，再通过二分法细化中点位置。与 CPU 实现相比，论文中壁面配对和中点生成两个阶段分别加速了 4.2～18.5 倍和 4.8～9.8 倍。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 <i>gMidSurf</i>: Hierarchical GPU-based Mid-surface Abstraction for Thin-walled CAD Models
@@ -200,7 +200,7 @@ Computer-Aided Design, Volume 199, October 2026, Article 104132. <a href="https:
 <p><a href="../CTSN/">CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network</a></p>
 <p><a href="../DCloth/">D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network</a></p>
 <p><a href="../NCloth/">N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks</a></p>
-<p><a href="../PCloth/">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

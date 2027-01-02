@@ -8,7 +8,7 @@ D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>D-Cloth 将布料形变分为静态形状、大尺度动态变化和细小褶皱三个部分，用基于蒙皮的三阶段网络逐步预测服装随角色运动产生的变化。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>同一姿态下，角色刚停下与静止时的衣物形状可能不同。D-Cloth 将形变分成静态形状、大尺度动态变化和细小褶皱，用基于蒙皮的三阶段网络逐步预测。论文测试中，单次预测在 RTX 3090 上约耗时 3.65 毫秒，在 i7-7700 上约耗时 9.66 毫秒。</p><p>第一阶段从骨骼姿态出发，学习如何调整关节和蒙皮权重，得到静态衣形。后两阶段再补上运动造成的整体偏移和表面褶皱，便于分别观察姿态、惯性和细节对最终衣形的影响。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network
@@ -89,7 +89,7 @@ Yudi Li, Min Tang, Yun Yang, Ruofeng Tong, Bailin An, Shuangcai Yang, Yao Li, Qi
 
 <p><a href="../CTSN/index.html">CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network</a></p>
 <p><a href="../NCloth/index.html">N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks</a></p>
-<p><a href="../PCloth/index.html">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/index.html">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/index.html">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/index.html">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/index.html">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

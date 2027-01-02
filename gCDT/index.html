@@ -8,7 +8,7 @@ gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Trian
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>gCDT 在 GPU 上并行构造二维约束 Delaunay 三角剖分。算法在处理大规模点集时保留指定的边界和内部线段，适用于 CAD 网格生成和科学计算。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>将带有指定边界的平面区域划分为三角形时，必须保留输入线段。gCDT 在 GPU 上并行翻转三角形的公共边，并协调多条约束线段的插入，构建约束 Delaunay 三角剖分，处理大量长短不一的约束。在约含 90 万个顶点的 Letters 测试中，整体速度约为已有 GPU 算法 gDel2D 的 25 倍。</p><p>并行插入约束线段时，多条线段可能同时穿过同一片三角形。算法利用可见性判断缩小各条线段要修改的区域，避免不同线程同时改写同一片网格。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Triangulation
@@ -91,7 +91,7 @@ Constrained Delaunay Triangulation. Proceedings of the ACM SIGGRAPH 2026 Confere
 <p><a href="../CTSN/">CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network</a></p>
 <p><a href="../DCloth/">D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network</a></p>
 <p><a href="../NCloth/">N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks</a></p>
-<p><a href="../PCloth/">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

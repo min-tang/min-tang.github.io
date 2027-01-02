@@ -8,7 +8,7 @@ gDist: Efficient Distance Computation between 3D Meshes on GPU
 <link rel="stylesheet" href="../Data/files/project.css">
 </head><body link="#95DDFF" bgcolor="#333333" text="#dddddd" vlink="#AAAAAA">
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>gDist 利用 GPU 并行计算三维网格间的最小和最大距离，可用于判断物体间隙和空间范围。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>机器人规划运动时，需要快速判断两个复杂零件之间还剩多少间隙。gDist 先用包围盒估计距离范围，排除不可能产生极值的区域，再在 GPU 上并行计算三维网格间的最小和最大距离。在论文图 1 的双环案例中，每个环约含 750 万个三角形，RTX 4090 仅用 0.38 毫秒就算出了该帧的最小距离，速度约为 CPU 算法 PQP 的 54 倍。</p><p>最小距离反映两个物体最接近的位置，最大距离反映它们最远的两个点。上面的 54 倍对应单帧。对双环连续旋转的多帧序列，论文报告的平均加速比最高为 26 倍。</p></details>
 <font face="verdana,sans-serif"><p:colorscheme colors="#666699,#ffffff,#3e3e5c,#ccff66,#60597b,#6666ff,#99ccff,#ffff99">
 <div style="mso-char-wrap: 1; mso-kinsoku-overflow: 1; tab-interval: .5625in" class="O" v:shape="_x0000_s1026"><font size="+4">
 gDist: Efficient Distance Computation between 3D Meshes on GPU
@@ -90,7 +90,7 @@ Tokyo, Japan. ACM, New York, NY, USA, 11 pages. https://doi.org/10.1145/
 <p><a href="../CTSN/">CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network</a></p>
 <p><a href="../DCloth/">D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network</a></p>
 <p><a href="../NCloth/">N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks</a></p>
-<p><a href="../PCloth/">P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
+<p><a href="../PCloth/">P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators</a></p>
 <p><a href="../ICloth/">I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation</a></p>
 <p><a href="../PSCC/">PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs</a></p>
 <p><a href="../gpuCloth/">I-Cloth: API for fast and reliable cloth simulation with CUDA</a></p>

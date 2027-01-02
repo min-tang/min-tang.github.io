@@ -233,7 +233,7 @@ div.WordSection1
 <body bgcolor="#333333" lang=EN-US link="#95DDFF" vlink="#AAAAAA"
 style='tab-interval:40.45pt' screen_capture_injected=true>
 <nav><a href="../">Min Tang</a> · <a href="../Data/projects.html">All projects</a></nav>
-<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>BVH-OR 记录包围体层次树的遍历前沿，跟踪模型变形后树结构的变化。算法据此重新排序和调整树结构，改善 GPU 的缓存利用率，支持物体间碰撞与自碰撞检测。</p></details>
+<details class="intro" lang="zh-CN"><summary>中文简介</summary><p>物体不断变形会让原来的包围体层次树逐渐失效。BVH-OR 记录上一次遍历到的节点对，根据树的质量重新排序并调整局部结构。测试中，该方法比对比的层次树和空间划分方法更快，尤其适合相邻帧变化较小的场景。</p><p>一帧结束时，算法记下检测停在哪些节点对上。下一帧中，如果多数区域只发生小幅移动，就可以利用这些记录重新安排访问顺序，减少 GPU 反复读取分散数据的开销。</p></details>
 
 <div class=WordSection1>
 

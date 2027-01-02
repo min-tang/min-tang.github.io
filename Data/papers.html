@@ -41,7 +41,7 @@
       <a href="../TraceCAD/">Project</a> · <a href="../TraceCAD/#video">Video</a> · <a href="../TraceCAD/TraceCAD-AAAI27-Poster-A0.pdf">Poster</a> ·
       <a href="https://arxiv.org/pdf/2608.03062">https://arxiv.org/pdf/2608.03062</a>
 </p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>TraceCAD 将设计要求与CAD 建模步骤、执行日志和视觉检查关联起来。操作失败时，智能体局部修改程序，再检查已满足的要求是否仍然成立。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CAD 智能体修复一个建模错误时，可能破坏已经正确的几何特征。TraceCAD 将设计要求与执行记录关联，只在出错步骤及其依赖范围内尝试修改，再检查原有特征是否保留。在 200 个模型的消融实验中，加入局部搜索后，每个任务平均调用代码智能体的次数从 3.0 次降至 1.5 次，几何退化得分从 0.7296 降至 0.3456（越低越好）。</p></details>
 </li>
 <li>
 <p>Junfeng Zhang, Li Ye, <strong>Min Tang</strong>, Peng Du, Hailong Li, Ruofeng Tong,
@@ -57,44 +57,41 @@
 <p>Li Ye, Xinhang Zhou, Xingyu Yang, Peng Fan, Ruofeng Tong, Hailong Li, Peng Du and <strong>Min Tang</strong>,
       gMidSurf: Hierarchical GPU-based Mid-surface Abstraction for Thin-walled CAD Models. Computer-Aided Design, Volume 199, 2026, 104132.
       <a href="https://min-tang.github.io/gMidSurf/">https://min-tang.github.io/gMidSurf/</a>,
-      also at <a href="https://doi.org/10.1016/j.cad.2026.104132">https://doi.org/10.1016/j.cad.2026.104132</a>.
-</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gMidSurf 在 GPU 上并行处理薄壁 CAD 模型中面提取的两个关键步骤：壁面配对和中点生成。算法依次检查法向、重叠范围和距离，逐层淘汰不合适的候选面。</p></details>
+      also at <a href="https://doi.org/10.1016/j.cad.2026.104132">https://doi.org/10.1016/j.cad.2026.104132</a>. · <a href="../gMidSurf/files/gMidSurf_CAD.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>薄壁零件做有限元分析时，常用位于内外壁之间的中面代替实体。复杂零件的壁面很多，逐对检查十分耗时。为加速中面提取，gMidSurf 在 GPU 上依次按法向、重叠范围和距离筛选候选壁面，再并行生成中点。在论文的实际模型测试中，候选搜索空间缩小到原来的 1/10～1/100；使用一块 RTX 5090D，完整流程相对所比较的方法加速了 5～15 倍。</p></details>
 </li>
 <li>
 <p>Li Ye, Xinhang Zhou, Peng Fan, Ruofeng Tong, Hailong Li, Peng Du, and <strong>Min Tang</strong>, MidSurfer: Efficient Mid-surface Abstraction from Variable Thin-walled Models.
       Computer-Aided Design (2026), Volume 190, 103965. <a href="https://min-tang.github.io/MidSurf/">https://min-tang.github.io/MidSurf/</a>,
-      also at <a href="https://doi.org/10.1016/j.cad.2025.103965">https://doi.org/10.1016/j.cad.2025.103965</a>.</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>同一零件的壁厚可能随位置变化，直接按固定间距寻找相对壁面容易出错。MidSurfer 研究如何实现壁面自动配对与中面提取，为薄壁结构的有限元分析简化模型。</p></details>
+      also at <a href="https://doi.org/10.1016/j.cad.2025.103965">https://doi.org/10.1016/j.cad.2025.103965</a>. · <a href="../MidSurf/files/CAD-MidSurfer.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>变厚度薄壁零件的内外壁间距并不固定，按统一距离配对容易选错壁面。MidSurfer 根据壁面类型和相邻关系自动识别对应壁面并完成中面提取，减少人工指定配对的工作。论文报告，在几何提取阶段，该方法的处理速度为对比方法的 4～12 倍，还能处理部分 Parasolid 未能完成的模型。</p></details>
 </li>
 <li>
 <p>Xiaolong Yin, Xingyu Lu, Jiahang Shen, Jingzhe Ni, Hailong Li, Ruofeng Tong, <strong>Min Tang</strong>, and Peng Du, RLCAD: Reinforcement Learning Training Gym for Revolution
        Involved CAD Command Sequence Generation. Computer-Aided Design (2026), Volume 192, 104027.
        <a href="https://yinxiaolog.github.io/rlcad.github.io/">https://yinxiaolog.github.io/rlcad.github.io/</a>,
-        also at <a href="https://doi.org/10.1016/j.cad.2025.104027">https://doi.org/10.1016/j.cad.2025.104027</a>.</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>RLCAD 提供强化学习训练环境，研究智能体如何生成包含旋转成形操作的 CAD 建模指令序列。</p></details>
+        also at <a href="https://doi.org/10.1016/j.cad.2025.104027">https://doi.org/10.1016/j.cad.2025.104027</a>. · <a href="https://arxiv.org/abs/2503.18549">arXiv</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>只用拉伸操作很难表达车削件等旋转形状。RLCAD 让智能体根据目标零件的边界表示逐步选择建模操作，几何引擎执行指令，并根据当前形状与目标的差异提供反馈。系统能生成包含旋转成形的指令序列，论文报告的指令生成速度为此前训练环境的 39 倍。</p></details>
 </li>
 <li>
 <p>Li Ye, Xinhang Zhou, Xingyu Yang, Peng Fan, Ruofeng Tong, Hailong Li, Peng Du, and <strong>Min Tang</strong>, gMidSurf: Hierarchical GPU-based Mid-surface Abstraction for Thin-walled CAD Models. Proceedings of CVM 2026, April 10-12, 2026, Seoul, South Korea.</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍 gMidSurf 分层中面提取方法，重点是如何把薄壁零件的中面计算组织成适合 GPU 并行执行的任务。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>这篇 CVM 会议论文介绍了薄壁 CAD 模型的分层中面提取方法。它将壁面配对和中点计算拆成可并行执行的任务。相关算法和测试数据见同年发表的 <a href="../gMidSurf/">gMidSurf 期刊论文与项目页</a>。</p></details>
 </li>
 <li>
 <p>Peng Fan, <strong>Min Tang</strong>, Ruofeng Tong, Lili He, Peng Du, and Hailong Li,  gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Triangulation,
-      Proceedings of the ACM SIGGRAPH 2026 Conference Papers, Article 31, 10 pages, 2026. <a href="https://doi.org/10.1145/3799902.3811042">DOI: 10.1145/3799902.3811042</a>.  <a href="https://min-tang.github.io/gCDT/">https://min-tang.github.io/gCDT/</a>
-</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gCDT 在 GPU 上并行构造二维约束 Delaunay 三角剖分。算法在处理大规模点集时保留指定的边界和内部线段，适用于 CAD 网格生成和科学计算。</p></details>
+      Proceedings of the ACM SIGGRAPH 2026 Conference Papers, Article 31, 10 pages, 2026. <a href="https://doi.org/10.1145/3799902.3811042">DOI: 10.1145/3799902.3811042</a>.  <a href="https://min-tang.github.io/gCDT/">https://min-tang.github.io/gCDT/</a> · <a href="../gCDT/files/gcdt.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将带有指定边界的平面区域划分为三角形时，必须保留输入线段。gCDT 在 GPU 上并行翻转三角形的公共边，并协调多条约束线段的插入，构建约束 Delaunay 三角剖分，处理大量长短不一的约束。在约含 90 万个顶点的 Letters 测试中，整体速度约为已有 GPU 算法 gDel2D 的 25 倍。</p></details>
 </li>
 <li>
 <p>Haopeng Fan, <strong>Min Tang</strong>, Leonardo Sacht, Qiang Zou, Ruofeng Tong, and Peng Du, GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes,
-      ACM Transactions on Graphics 45(4), Article 47, 12 pages, 2026 (SIGGRAPH 2026 Journal Track). <a href="https://doi.org/10.1145/3811287">DOI: 10.1145/3811287</a>.  <a href="https://min-tang.github.io/GCHD/">https://min-tang.github.io/GCHD/</a>
-</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>GCHD 在 GPU 上用分支定界法计算两个三角网格之间的有向豪斯多夫距离。算法持续更新距离的上下界，即使两个模型非常接近，也能判断结果是否满足给定的误差要求。</p></details>
+      ACM Transactions on Graphics 45(4), Article 47, 12 pages, 2026 (SIGGRAPH 2026 Journal Track). <a href="https://doi.org/10.1145/3811287">DOI: 10.1145/3811287</a>.  <a href="https://min-tang.github.io/GCHD/">https://min-tang.github.io/GCHD/</a> · <a href="../GCHD/files/sig2026_Hausdorff_dist.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>两个三角网格几乎重合时，如何确认从一个网格到另一个网格的最大偏差仍在容差内？GCHD 在 GPU 上用分支定界法逐步收紧有向豪斯多夫距离的上下界，直到达到指定精度。在论文图 1 的近重合模型测试中，同一容差下，直接移植到 GPU 的基线方法耗时 174 毫秒，GCHD 耗时 14 毫秒。</p></details>
 </li>
 <li>
 <p>Fengxiao Fan, Jingzhe Ni, Xiaolong Yin, Sirui Wang, Xingyu Lu, Qiang Zou, Ruofeng Tong, <strong>Min Tang</strong>, and Peng Du,
       CADDesigner: Conceptual CAD Model Generation with a General-Purpose Agent, Computer-Aided Design, 198 (September 2026), 104087. <a href="https://doi.org/10.1016/j.cad.2026.104087">DOI: 10.1016/j.cad.2026.104087</a>.
-       <a href="https://562590763.github.io/CADDesigner/">https://562590763.github.io/CADDesigner/</a>.</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CADDesigner 让通用智能体根据设计要求编写并执行 CAD 建模程序，再根据渲染结果检查和调整形状，支持概念设计阶段的迭代。</p></details>
+       <a href="https://562590763.github.io/CADDesigner/">https://562590763.github.io/CADDesigner/</a>. · <a href="https://arxiv.org/abs/2508.01031">arXiv</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>概念设计往往需要反复调整形状。CADDesigner 让通用智能体根据设计要求编写建模程序，运行后对照渲染图修改代码，并把设计案例存入知识库供后续任务检索。在论文的概念建模测试中，该方法生成的模型质量优于所比较的基线方法。</p></details>
 </li>
 <li>
 <p>Ming Liu, Yifan Huo, Junhong Zheng, <strong>Min Tang</strong>, Lili He, CGMDN: Collaborative-guided active generation for denoising multimodal recommendation,
@@ -116,25 +113,22 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Peng Fan, Wei Wang, Ruofeng Tong, Hailong Li, and <strong>Min Tang</strong>, gDist: Efficient Distance Computation between 3D Meshes on GPU, In SIGGRAPH Asia 2024 Conference Papers (SA '24). Association for Computing Machinery, New York, NY, USA, Article 71, 1–11. <a href="https://doi.org/10.1145/3680528.3687619">https://doi.org/10.1145/3680528.3687619</a>,
-	    also at <a href="https://arxiv.org/abs/2411.11244">https://arxiv.org/abs/2411.11244</a> and <a href="https://min-tang.github.io/gDist/">https://min-tang.github.io/gDist/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gDist 利用 GPU 并行计算三维网格间的最小和最大距离，可用于判断物体间隙和空间范围。</p></details>
+	    also at <a href="https://arxiv.org/abs/2411.11244">https://arxiv.org/abs/2411.11244</a> and <a href="https://min-tang.github.io/gDist/">https://min-tang.github.io/gDist/</a> · <a href="../gDist/files/gdist-main.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>机器人规划运动时，需要快速判断两个复杂零件之间还剩多少间隙。gDist 先用包围盒估计距离范围，排除不可能产生极值的区域，再在 GPU 上并行计算三维网格间的最小和最大距离。在论文图 1 的双环案例中，每个环约含 750 万个三角形，RTX 4090 仅用 0.38 毫秒就算出了该帧的最小距离，速度约为 CPU 算法 PQP 的 54 倍。</p></details>
 </li>
 <li>
-<p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Shuangcai Yang, Yao Li, Bailin An, Qilong Kou, CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network, Computational Visual Media (Proceedings of CVM 2023), 10, 471–485, 2024. <a href="https://link.springer.com/article/10.1007/s41095-023-0344-6">https://link.springer.com/article/10.1007/s41095-023-0344-6</a> (also at <a href="https://min-tang.github.io/CTSN/">https://min-tang.github.io/CTSN/</a>)</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CTSN 利用双流蒙皮网络分别学习衣物的整体形变和局部褶皱，根据骨骼姿态预测服装的三维形状。方法也适用于非人形的骨骼角色。</p></details>
+<p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Shuangcai Yang, Yao Li, Bailin An, Qilong Kou, CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network, Computational Visual Media (Proceedings of CVM 2023), 10, 471–485, 2024. <a href="https://link.springer.com/article/10.1007/s41095-023-0344-6">https://link.springer.com/article/10.1007/s41095-023-0344-6</a> (also at <a href="https://min-tang.github.io/CTSN/">https://min-tang.github.io/CTSN/</a>) · <a href="../CTSN/files/CVMJ.pdf">PDF</a> · <a href="https://arxiv.org/abs/2305.18808">arXiv</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>角色改变姿态时，衣物既会整体移动，也会产生局部褶皱。CTSN 采用双流蒙皮网络，分别从骨骼和网格学习这两类变化，预测相对于服装模板的形变。论文测试中，在 RTX 3090 上预测单个服装网格约需 7 毫秒，方法也适用于非人形骨骼角色。</p></details>
 </li>
 
 </ol>
 <h3 id="2023">2023</h3>
 <ol>
 <li>
-<p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Bailin An, Shuangcai Yang, Yao Li, Qilong Kou, D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network, Computer Graphics Forum, 42(7): e14937, (Proceedings of Pacific Graphics 2023), 2023. (<a href="https://min-tang.github.io/DCloth/">https://min-tang.github.io/DCloth/</a>)</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>D-Cloth 将布料形变分为静态形状、大尺度动态变化和细小褶皱三个部分，用基于蒙皮的三阶段网络逐步预测服装随角色运动产生的变化。</p></details>
+<p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Bailin An, Shuangcai Yang, Yao Li, Qilong Kou, D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network, Computer Graphics Forum, 42(7): e14937, (Proceedings of Pacific Graphics 2023), 2023. (<a href="https://min-tang.github.io/DCloth/">https://min-tang.github.io/DCloth/</a>) · <a href="../DCloth/files/dcloth.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>同一姿态下，角色刚停下与静止时的衣物形状可能不同。D-Cloth 将形变分成静态形状、大尺度动态变化和细小褶皱，用基于蒙皮的三阶段网络逐步预测。论文测试中，单次预测在 RTX 3090 上约耗时 3.65 毫秒，在 i7-7700 上约耗时 9.66 毫秒。</p></details>
 </li>
-<li>
-<p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Shuangcai Yang, Yao Li, Bailin An, Qilong Kou, CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network, accepted by Computational Visual Media (Proceedings of CVM 2023), 2023. <a href="https://arxiv.org/abs/2305.18808">https://arxiv.org/abs/2305.18808</a> (also at <a href="https://min-tang.github.io/CTSN/">https://min-tang.github.io/CTSN/</a>)</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍如何用两条网络分支处理骨骼驱动的角色与服装之间的关系，从角色姿态推断布料形变。</p></details>
-</li>
+
 <li>
 <p>Diqiong Jiang, Dan Song, Ruofeng Tong, <strong>Min Tang</strong>, StyleIPSB: Identity-Preserving Semantic Basis of StyleGAN for High Fidelity Face Swapping, Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023, pp. 352-361. <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Jiang_StyleIPSB_Identity-Preserving_Semantic_Basis_of_StyleGAN_for_High_Fidelity_Face_CVPR_2023_paper.pdf">pdf</a></p>
 <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>StyleIPSB 在 StyleGAN 的表示空间中寻找与身份有关的语义基，用于换脸时保留目标身份特征。</p></details>
@@ -150,11 +144,11 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Xiaorui Chen, <strong>Min Tang</strong>, Cheng Li, Dinesh Manocha, Ruofeng Tong, BADF: Bounding Volume Hierarchies Centric Adaptive Distance Field Computation for Deformable Objects on GPUs, Journal of Computer Science and Technology, 37(3): 731-740, May 2022. <a href="https://min-tang.github.io/Data/badf-cxr2022.pdf">https://min-tang.github.io/Data/badf-cxr2022.pdf</a> </p>
 <p>陈潇瑞, <strong>唐敏</strong>, 李澄, Dinesh Manocha, 童若锋. 以BVH为中心的基于GPU的可变形物体距离场构建算法[J]. 计算机科学技术学报, 2022, 37(3): 731-740. </p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>BADF 借助包围体层次结构为变形物体自适应地计算距离场，在不同区域安排不同精度的距离计算。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>物体变形时，空间各点到表面的距离也会变化。BADF 用包围体层次结构构建自适应八叉树距离场，并利用相邻帧的相似性减少重复计算。论文报告，GPU 实现比所比较的 CPU 算法快约 20～50 倍，在 GTX 1060 上可交互地更新含 6 万个三角形的变形模型的距离场。</p></details>
 </li>
 <li>
 <p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Zi Huang, Ruofeng Tong, Shuangcai Yang, Yao Li, Dinesh Manocha, N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks, Computer Graphics Forum, 41(2): 547-558 (Proceedings of Eurographics 2022), 2022. <a href="https://min-tang.github.io/NCloth/">https://min-tang.github.io/NCloth/</a> (also at <a href="https://arxiv.org/abs/2112.06397">https://arxiv.org/abs/2112.06397</a>)</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>N-Cloth 用网格神经网络预测布料与障碍物相互作用时的三维形变。布料和障碍物都用三角网格表示，无需固定网格拓扑。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>布料与障碍物的网格连接方式各不相同，固定拓扑的模型难以通用。N-Cloth 用图卷积编码布料模板和障碍物网格，再预测布料贴合障碍物后的三维形状。方法支持不同拓扑的三角网格，论文在 RTX 3090 上报告了每秒 30～45 帧的生成速度。</p></details>
 </li>
 <li>
 <p>Diqiong Jiang, Yiwei Jin, Fang-Lue Zhang, Yu-Kun Lai, Risheng Deng, Ruofeng Tong, <strong>Min Tang</strong>, Reconstructing Recognizable 3D Face Shapes based on 3D Morphable Models,  Computer Graphics Forum, 41: 348-364, 2022. <a href="https://doi.org/10.1111/cgf.14513">https://doi.org/10.1111/cgf.14513</a>, also at <a href="https://arxiv.org/abs/2104.03515">https://arxiv.org/abs/2104.03515</a>.</p>
@@ -180,16 +174,16 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <h3 id="2020">2020</h3>
 <ol>
 <li>
-<p>Cheng Li, <strong>Min Tang</strong>, Ruofeng Tong, Ming Cai, Jieyi Zhao, Dinesh Manocha, P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators, ACM Transactions on Graphics, 39(6), Article 108 (December 2020), 15 pages (Proc. of ACM SIGGRAPH Asia), 2020.  <a href="https://min-tang.github.io/PCloth/">https://min-tang.github.io/PCloth/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>P-Cloth 将布料仿真分配到多块 GPU 上，通过动态组装系统矩阵和流水线式隐式积分，加快高分辨率布料的交互仿真。</p></details>
+<p>Cheng Li, <strong>Min Tang</strong>, Ruofeng Tong, Ming Cai, Jieyi Zhao, Dinesh Manocha, P-Cloth: Interactive Complex Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators, ACM Transactions on Graphics, 39(6), Article 180 (December 2020), 15 pages (Proc. of ACM SIGGRAPH Asia), 2020.  <a href="https://min-tang.github.io/PCloth/">https://min-tang.github.io/PCloth/</a> · <a href="../PCloth/files/pcloth.pdf">PDF</a> · <a href="https://doi.org/10.1145/3414685.3417763">DOI</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>多层服装的网格越细，求解布料运动方程和处理碰撞的开销就越大。P-Cloth 将矩阵组装和隐式时间积分分配到多块 GPU 上，并用空间哈希筛选碰撞。在论文图 1 的四组服装测试中，网格规模约为 57 万至 165 万个三角形，多 GPU 工作站每秒可模拟 2～8 帧。</p></details>
 </li>
 <li>
-<p>Xinlei Wang*, Minchen Li* (equal contribution), Yu Fang, Xinxin Zhang, Ming Gao, <strong>Min Tang</strong>, Danny M. Kaufman, Chenfanfu Jiang, Hierarchical Optimization Time Integration for CFL-rate MPM Stepping, ACM Transactions on Graphics, 39(3), Article 21 (April 2020), 16 pages.</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把物质点法的时间推进写成分层优化问题，研究如何按 CFL 条件所对应的时间步长推进仿真。</p></details>
+<p>Xinlei Wang*, Minchen Li* (equal contribution), Yu Fang, Xinxin Zhang, Ming Gao, <strong>Min Tang</strong>, Danny M. Kaufman, Chenfanfu Jiang, Hierarchical Optimization Time Integration for CFL-rate MPM Stepping, ACM Transactions on Graphics, 39(3), Article 21 (April 2020), 16 pages. · <a href="https://arxiv.org/abs/1911.07913">arXiv</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>物质点法（MPM）模拟材料大变形时，每个隐式时间步都要解非线性方程。HOT 把多重网格方法与拟牛顿求解器结合，在不同分辨率上逐步修正解。与论文测试的优化隐式 MPM 程序相比，最高加速约为 10 倍。</p></details>
 </li>
 <li>
-<p>Xinlei Wang*, Yuxing Qiu* (equal contribution), Stuart R. Slattery, Yu Fang, Minchen Li, Song-Chun Zhu, Yixin Zhu, <strong>Min Tang</strong>, Dinesh Manocha, Chenfanfu Jiang, A Massively Parallel and Scalable Multi-GPU Material Point Method, ACM Transactions on Graphics, 39(4), Article 30 (July 2020), 15 pages. (Proc. of ACM SIGGRAPH), 2020. </p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在多块 GPU 之间组织物质点与网格的计算，使物质点法能够处理更大规模的仿真。</p></details>
+<p>Xinlei Wang*, Yuxing Qiu* (equal contribution), Stuart R. Slattery, Yu Fang, Minchen Li, Song-Chun Zhu, Yixin Zhu, <strong>Min Tang</strong>, Dinesh Manocha, Chenfanfu Jiang, A Massively Parallel and Scalable Multi-GPU Material Point Method, ACM Transactions on Graphics, 39(4), Article 30 (July 2020), 15 pages. (Proc. of ACM SIGGRAPH), 2020. · <a href="https://squarefk.com/static/files/2020MultiGPU.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>大规模材料仿真需要反复在粒子和网格之间交换数据。研究将网格到粒子、再回到网格的计算合并，减少中间数据存储，并把稀疏网格计算分配到多块 GPU 上。论文展示了一个包含 9,380 万个粒子的模拟案例，每帧约需 3.9 分钟。</p></details>
 </li>
 
 </ol>
@@ -204,24 +198,24 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <h3 id="2018">2018</h3>
 <ol>
 <li>
-<p><strong>Min Tang</strong>, Tongtong Wang, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation, ACM Transactions on Graphics, 37(6), Article 204 (November 2018), 10 pages (Proc. of ACM SIGGRAPH Asia), 2018. <a href="https://min-tang.github.io/ICloth/">https://min-tang.github.io/ICloth/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>I-Cloth 利用碰撞响应求解器相邻迭代之间的时空连续性，增量更新需要处理的接触信息，减少 GPU 布料仿真中的重复计算。</p></details>
+<p><strong>Min Tang</strong>, Tongtong Wang, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation, ACM Transactions on Graphics, 37(6), Article 204 (November 2018), 10 pages (Proc. of ACM SIGGRAPH Asia), 2018. <a href="https://min-tang.github.io/ICloth/">https://min-tang.github.io/ICloth/</a> · <a href="../ICloth/files/icloth.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>布料碰撞求解中，相邻两次迭代往往只有部分顶点发生明显变化。I-Cloth 跟踪这些顶点，利用空间哈希增量更新连续碰撞检测，再按碰撞区域消除穿插。论文在单块 GTX 1080 上模拟多层复杂服装，达到每秒 2～8 帧，比所比较的算法快约 7～10 倍。</p></details>
 </li>
 <li>
 <p>Zhendong Wang, Longhua Wu, Marco Fratarcangeli, <strong>Min Tang</strong>, and Huamin Wang, Parallel Multigrid for Nonlinear Cloth Simulation, Computer Graphics Forum, 37(7): 131-141, (Proceedings of Pacific Graphics 2018, Best Paper Award), 2018.</p>
 <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>使用并行多重网格方法，在不同分辨率上求解非线性布料仿真中的方程。</p></details>
 </li>
 <li>
-<p><strong>Min Tang</strong>, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs, Proc. ACM Comput. Graph. Interact. Tech. 1, 1, Article 18 (July 2018), 18:1-18. <a href="https://min-tang.github.io/PSCC/">https://min-tang.github.io/PSCC/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>PSCC 结合法向锥和空间哈希，在 GPU 上并行筛选可能发生自碰撞的网格区域，减少需要逐对检查的三角形数量。</p></details>
+<p><strong>Min Tang</strong>, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs, Proc. ACM Comput. Graph. Interact. Tech. 1, 1, Article 18 (July 2018), 18:1-18. <a href="https://min-tang.github.io/PSCC/">https://min-tang.github.io/PSCC/</a> · <a href="../PSCC/files/pscc.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>复杂服装有大量三角形，逐对检查布料是否与自身相撞代价很高。PSCC 先根据曲面朝向排除不会自碰撞的区域，再用空间哈希找出邻近三角形。在论文的单层和多层服装测试中，碰撞检测速度为所比较 GPU 算法的 6～8 倍。</p></details>
 </li>
 <li>
-<p>Xinlei Wang, <strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Efficient BVH-based Collision Detection Scheme with Ordering and Restructuring, Computer Graphics Forum, 37(2): 227-237, (Proceedings of Eurographics 2018), 2018. <a href="https://min-tang.github.io/BVH-OR/">https://min-tang.github.io/BVH-OR/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>BVH-OR 记录包围体层次树的遍历前沿，跟踪模型变形后树结构的变化。算法据此重新排序和调整树结构，改善 GPU 的缓存利用率，支持物体间碰撞与自碰撞检测。</p></details>
+<p>Xinlei Wang, <strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Efficient BVH-based Collision Detection Scheme with Ordering and Restructuring, Computer Graphics Forum, 37(2): 227-237, (Proceedings of Eurographics 2018), 2018. <a href="https://min-tang.github.io/BVH-OR/">https://min-tang.github.io/BVH-OR/</a> · <a href="../BVH-OR/files/eg2018.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>物体不断变形会让原来的包围体层次树逐渐失效。BVH-OR 记录上一次遍历到的节点对，根据树的质量重新排序并调整局部结构。测试中，该方法比对比的层次树和空间划分方法更快，尤其适合相邻帧变化较小的场景。</p></details>
 </li>
 <li>
-<p>Tongtong Wang, <strong>Min Tang</strong>, Zhendong Wang, and Ruofeng Tong, Accurate Self-Collision Detection Using Enhanced Dual-Cone Method, Computers &amp; Graphics, 73, 70-79, 2018. <a href="https://min-tang.github.io/DCC/">https://min-tang.github.io/DCC/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>DCC 改进了基于法向锥的双锥检测方法，用于判断变形三角网格是否与自身相交。它既能检查某一时刻的状态，也能检测整个运动区间内的碰撞。</p></details>
+<p>Tongtong Wang, <strong>Min Tang</strong>, Zhendong Wang, and Ruofeng Tong, Accurate Self-Collision Detection Using Enhanced Dual-Cone Method, Computers &amp; Graphics, 73, 70-79, 2018. <a href="https://min-tang.github.io/DCC/">https://min-tang.github.io/DCC/</a> · <a href="../DCC/files/dcc.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>检测网格自碰撞时，过早排除候选区域可能漏掉真实接触。DCC 联合使用法向锥和副法向锥，在包围体层次树中逐层判断。论文测试中，改进方法检出了所有自碰撞，并比对比的高层剔除方法更快。</p></details>
 </li>
 <li>
 <p>Jiang Du, Dan Song, Yan-Long Tang, Ruofeng Tong, <strong>Min Tang</strong>, "Edutainment 2017" a visual and semantic representation of 3D face model for reshaping face in images. J. Vis. 21(4): 649-660 (2018).</p>
@@ -237,7 +231,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Tongtong Wang, Zhihua Liu, <strong>Min Tang</strong>, Ruofeng Tong, and Dinesh Manocha, Efficient and Reliable Self-Collision Culling using Unprojected Normal Cones, Computer Graphics Forum, 36(8), 487-498, 2017. <a href="https://min-tang.github.io/SCC/">https://min-tang.github.io/SCC/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用未投影的法向锥描述曲面片上法向的分布，快速排除不存在自碰撞的区域。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>为了快速排除不会自碰撞的曲面区域，SCC 直接用三维顶点做点与平面的位置判断，省去投影步骤。算法沿层次树复用上次遍历的结果，减少法向锥测试和内存开销，在包含数十万个三角形的测试模型上完成了连续自碰撞检测。</p></details>
 </li>
 <li>
 <p>Juntao Ye, Guanghui Ma, Liguo Jiang, Lan Chen, Jituo Li, Gang Xiong, Xiaopeng Zhang, and <strong>Min Tang</strong>, A Unified Cloth Untangling Framework Through Discrete Collision Detection, Computer Graphics Forum (Proceedings of Pacific Graphics 2017), 36(7), 217-228, 2017.</p>
@@ -260,8 +254,8 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>根据穿衣人体的二维剪影推断衣物遮挡下的三维人体形状。</p></details>
 </li>
 <li>
-<p><strong>Min Tang</strong>, Huamin Wang, Le Tang, Ruofeng Tong, and Dinesh Manocha, CAMA: Contact-Aware Matrix Assembly with Unified Collision Handling for GPU-based Cloth Simulation, Computer Graphics Forum, 35(2): 511–521, (Proceedings of Eurographics 2016), 2016. <a href="https://gamma.cs.unc.edu/CAMA/">https://gamma.cs.unc.edu/CAMA/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CAMA 针对高分辨率、多层布料的接触问题，在 GPU 上并行组装动力学系统矩阵，将接触信息纳入矩阵组装过程，统一处理布料仿真中的碰撞。</p></details>
+<p><strong>Min Tang</strong>, Huamin Wang, Le Tang, Ruofeng Tong, and Dinesh Manocha, CAMA: Contact-Aware Matrix Assembly with Unified Collision Handling for GPU-based Cloth Simulation, Computer Graphics Forum, 35(2): 511–521, (Proceedings of Eurographics 2016), 2016. <a href="https://gamma.cs.unc.edu/CAMA/">https://gamma.cs.unc.edu/CAMA/</a> · <a href="../CAMA/">Project</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>多层布料相互接触时，求解运动方程还要考虑不断变化的接触力。CAMA 在 GPU 上并行组装系统矩阵，把接触力纳入隐式时间积分。论文测试的复杂场景包含 10 万至 30 万个三角形，每帧模拟耗时数秒。</p></details>
 </li>
 <li>
 <p>Zhendong Wang, Tongtong Wang, <strong>Min Tang</strong>, and Ruofeng Tong, Efficient and robust strain limiting and treatment of simultaneous collisions with semidefinite programming, Computational Visual Media, 2(2): 119–130, (Proceedings of CVM 2016), 2016.</p>
@@ -285,9 +279,8 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>
-    Zhendong Wang, <strong>Min Tang</strong>, Ruofeng Tong, and Dinesh Manocha, TightCCD: Efficient and Robust Continuous Collision Detection using Tight Error Bounds, Computer Graphics Forum, 34(7): 289-298, (Proc. of Pacific Graphics), 2015. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a>
-</p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>TightCCD 为连续碰撞检测中的数值计算建立紧致的误差界，帮助判断接近接触时的检测结果是否可靠。</p></details>
+    Zhendong Wang, <strong>Min Tang</strong>, Ruofeng Tong, and Dinesh Manocha, TightCCD: Efficient and Robust Continuous Collision Detection using Tight Error Bounds, Computer Graphics Forum, 34(7): 289-298, (Proc. of Pacific Graphics), 2015. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a> · <a href="https://gamma-web.iacs.umd.edu/BSC/TightCCD.pdf">PDF</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>两个三角形几乎接触时，浮点舍入误差可能改变碰撞判断。TightCCD 分析 Bernstein 多项式符号判定中的误差界，使有限精度计算也能可靠判断接触。在论文的物理仿真测试中，查询速度为所比较的可靠连续碰撞检测算法的 5～15 倍。</p></details>
 </li>
 <li>
 <p>Ke-Li Cheng, Ruo-feng Tong, <strong>Min Tang</strong>, Michel Sarkis, and Jingye Qian, Parametric Human Body Reconstruction Based on Sparse Key Points, IEEE Transactions on Visualization and Computer Graphics, 2015, 22(11): 2467-2479.</p>
@@ -298,8 +291,8 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <h3 id="2014">2014</h3>
 <ol>
 <li>
-<p><strong>Min Tang</strong>, Ruofeng Tong, Zhendong Wang, and Dinesh Manocha, Fast and Exact Continuous Collision Detection with Bernstein Sign Classification, ACM Transactions on Graphics, 33(6), Article 186 (November 2014), 8 pages (Proc. of ACM SIGGRAPH Asia), 2014. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过分析 Bernstein 多项式系数的符号，对运动几何元素之间的连续碰撞作精确判定。</p></details>
+<p><strong>Min Tang</strong>, Ruofeng Tong, Zhendong Wang, and Dinesh Manocha, Fast and Exact Continuous Collision Detection with Bernstein Sign Classification, ACM Transactions on Graphics, 33(6), Article 186 (November 2014), 8 pages (Proc. of ACM SIGGRAPH Asia), 2014. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4283478/">Full text</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>两个运动的三角形是否在相邻帧之间相撞？研究利用 Bernstein 多项式系数的符号排除不可能相交的情况，再用精确几何计算处理难以判断的情形。论文测试中，碰撞判定速度比此前的精确算法快一个数量级以上。</p></details>
 </li>
 <li>
 <p>Feng Wang, Lanfen Lin, and <strong>Min Tang</strong>, A New Sketch-based 3D Model Retrieval Approach by using Global and Local Features, Graphical Models, Vol. 76, No. 3, pp.128-139, May 2014.</p>
@@ -374,7 +367,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, Sung-Eui Yoon, Peng Du, Jae-Pil Heo, and Ruo-Feng Tong. 2011. VolCCD: Fast continuous collision culling between deforming volume meshes. ACM Transactions on Graphics, 30(5), Article 111 (October 2011), 15 pages. <a href="https://gamma.cs.unc.edu/volccd/">https://gamma.cs.unc.edu/volccd/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>VolCCD 面向随时间变形的体网格，提前排除整个时间步内不可能相撞的网格区域。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>体网格发生形变甚至被切开时，仍需找出首次接触的时刻。VolCCD 在整个时间区间内检查能否用分离轴排除碰撞，再对剩余区域精查。在肝脏切割案例中，每帧连续碰撞查询平均耗时 53.2 毫秒，速度超过对比方法的 10 倍。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, Jiang Lin, and Ruofeng Tong, Collision-Streams: Fast GPU-based Collision Detection for Deformable Models, In Proceedings of ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (i3D 2011), San Francisco, CA, Feb. 18-20, 2011. <a href="https://gamma.cs.unc.edu/CSTREAMS/">https://gamma.cs.unc.edu/CSTREAMS/</a></p>
@@ -398,15 +391,12 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>《计算机图形学》教材，介绍计算机如何描述几何对象并生成图像。</p></details>
 </li>
 
-
-
-
 </ol>
 <h3 id="2010">2010</h3>
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Fast Continuous Collision Detection using Deforming Non-Penetration Filters, In Proceedings of ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (i3D 2010), Washington DC, Feb. 19-21, 2010: 7-13. <a href="https://gamma.cs.unc.edu/DNF/">https://gamma.cs.unc.edu/DNF/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用变形过程中仍然成立的非穿透条件，跳过无需精确求交的连续碰撞测试。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>顶点与三角形的运动包围盒即使重叠，也可能始终没有接触。该方法检查顶点在整个时间段内是否一直位于三角形的同一侧。在论文展示的布料测试帧中，与仅用包围体筛选相比，边与边之间的基本检测次数减少了 80%。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, MCCD: Multi-Core collision detection between deformable models using front-based decomposition, Graphical Models, Vol. 72, No. 2, pp.7-23, 2010. <a href="https://gamma.cs.unc.edu/PCD/">https://gamma.cs.unc.edu/PCD/</a></p>
@@ -443,7 +433,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Sean Curtis, Sung-Eui Yoon, and Dinesh Manocha, ICCD: Interactive Continuous Collision Detection between Deformable Models using Connectivity-Based Culling, IEEE Transactions on Visualization and Computer Graphics, vol. 15, no. 4, pp. 544-557, July/Aug. 2009. <a href="https://gamma.cs.unc.edu/CBC/">https://gamma.cs.unc.edu/CBC/</a></p>
-<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>ICCD 利用变形网格的连接关系剔除冗余测试，在交互过程中检查两个时刻之间的碰撞。</p></details>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>相邻三角形共享顶点或边，逐对做碰撞测试会产生大量重复计算。ICCD 利用网格连接关系排除冗余测试，再用包围体层次树筛选候选区域。在含 4 万个三角形的舞裙案例中，每帧完成全部碰撞查询约需 45 毫秒。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Multi-Core collision detection between deformable models, Proceedings of 2009 SIAM/ACM Joint Conference on Geometric and Physical Modeling. 2009: 355-360. <a href="https://gamma.cs.unc.edu/PCD/">https://gamma.cs.unc.edu/PCD/</a></p>
@@ -871,7 +861,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将人工智能搜索方法用于曲面求交，求取同时位于两张曲面上的几何位置。</p></details>
 </li>
       <li>
-            <p>Robust Boolean Operation fro Sculptured Models, Jian-Xin Ge, Shang-Ching Chou, <strong>Min Tang</strong>, Jin-Xiang Dong, Proceedings of CGIM2000, 2000.</p>
+            <p>Robust Boolean Operation for Sculptured Models, Jian-Xin Ge, Shang-Ching Chou, <strong>Min Tang</strong>, Jin-Xiang Dong, Proceedings of CGIM2000, 2000.</p>
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论自由曲面模型布尔运算的稳健性，关注相交与边界处理对结果实体的影响。</p></details>
 </li>
       <li>
@@ -887,7 +877,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>对自由曲面实体的质量属性进行分布式计算，将不同计算节点的局部结果组合起来。</p></details>
 </li>
       <li>
-            <p>Product Model Abstraction Based on Feature Analysis, Proceedings of AMSMA'2000, Mar, 2000.</p>
+            <p>Product Model Abstraction Based on Feature Analysis, Proceedings of AMSMA'2000, Mar, 2000. <small lang="zh-CN">（作者及页码待核实）</small></p>
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过分析构成产品的设计特征，区分主要结构与局部细节，形成简化的产品模型。</p></details>
 </li>
       <li>
@@ -963,16 +953,9 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
             <p><strong>Min Tang</strong>, Ye Wen, Zhenyu Zeng, A Product Modeling System Supporting Constraint Based Design Evolution, Proceedings of CAID&amp;CD'99, 407-412, Bangkok, Thailand, Nov, 1999.</p>
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以约束记录产品各部分之间的设计关系，使模型在设计方案演变时能够随参数调整。</p></details>
 </li>
+
       <li>
-            <p><strong>Min Tang</strong>, Jinxiang Dong, Robust Boolean Operation for an Uniformed Representation of Wire-frame, Solid and Surface Models, Proceedings of 6th CAD&amp;CG, 941-947, Shanghai, China, Oct, 1999.</p>
-      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论如何在同一几何表示中处理线框、曲面和实体之间的布尔运算。</p></details>
-</li>
-      <li>
-            <p><strong>Min Tang</strong>, Jianxing Ge, Jinxiang Dong, Ling Yu, Feature-based Hierarchy Spatial Index for Geometry Objects, Proceedings of 6th CAD&amp;CG, 948-951, Shanghai, China, Oct, 1999.</p>
-      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用特征信息组织多层空间索引，为几何对象的查找和定位提供支持。</p></details>
-</li>
-      <li>
-            <p>Yiying Tong, <strong>Min Tang</strong>, Jinxiang Dong, An Interference detection Algorithm for Sculptured Solids in Feautre-based Modeling System, Proceedings of CAID&amp;CD'99, 948-951, Bangkok, Thailand, Nov, 1999.</p>
+            <p>Yiying Tong, <strong>Min Tang</strong>, Jinxiang Dong, An Interference Detection Algorithm for Sculptured Solids in Feature-based Modeling System, Proceedings of CAID&amp;CD'99, 948-951, Bangkok, Thailand, Nov, 1999.</p>
       <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究特征建模过程中自由曲面实体之间的干涉检测，判断零件或局部特征是否占用相同空间。</p></details>
 </li>
       <li>
