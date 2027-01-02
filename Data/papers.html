@@ -21,8 +21,9 @@
 <a id="dblp-link" href="https://dblp.org/pid/88/5071-1.html">DBLP</a></nav>
 <h2 id="recent-publications">Publications</h2>
 <div id="filter" hidden>
-<label>Search by topic, author or venue <input type="search" id="query"></label>
+<label>Search by topic, author or venue <input type="search" id="query" placeholder="如：碰撞检测、CAD"></label>
 <output for="query"></output>
+<button id="toggle-intros" type="button" lang="zh-CN">展开全部中文简介</button>
 </div>
 <nav id="years" aria-label="Publication years"><a href="#2027">2027</a> <a href="#2026">2026</a> <a href="#2025">2025</a> <a href="#2024">2024</a> <a href="#2023">2023</a> <a href="#2022">2022</a> <a href="#2021">2021</a> <a href="#2020">2020</a> <a href="#2019">2019</a> <a href="#2018">2018</a> <a href="#2017">2017</a> <a href="#2016">2016</a> <a href="#2015">2015</a> <a href="#2014">2014</a> <a href="#2013">2013</a> <a href="#2012">2012</a> <a href="#2011">2011</a> <a href="#2010">2010</a> <a href="#2009">2009</a> <a href="#2008">2008</a> <a href="#2007">2007</a> <a href="#2006">2006</a> <a href="#2005">2005</a> <a href="#2004">2004</a> <a href="#2003">2003</a> <a href="#2002">2002</a> <a href="#2001">2001</a> <a href="#2000">2000</a> <a href="#1999">≤1999</a></nav>
 
@@ -32,6 +33,7 @@
 <p>殷小龙, 刘瑜, 沈加航, 卢星余, 范逢霄, 桑凡, <strong>唐敏</strong>, 童若锋, 杜鹏.
       基于双轨记忆与效用感知检索的CAD模型生成智能体[J]. 计算机辅助设计与图形学学报, 2027. <a href="https://doi.org/10.3724/SP.J.1089.2026-00139">DOI: 10.3724/SP.J.1089.2026-00139</a>
 </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将两类记忆与按效用检索的机制结合，让智能体在生成 CAD 模型时选用对当前任务有帮助的历史经验。</p></details>
 </li>
 <li>
 <p>Fengxiao Fan, Jingzhe Ni, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, <strong>Min Tang</strong>, Peng Du,
@@ -39,12 +41,14 @@
       <a href="../TraceCAD/">Project</a> · <a href="../TraceCAD/#video">Video</a> · <a href="../TraceCAD/TraceCAD-AAAI27-Poster-A0.pdf">Poster</a> ·
       <a href="https://arxiv.org/pdf/2608.03062">https://arxiv.org/pdf/2608.03062</a>
 </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>TraceCAD 将设计要求与CAD 建模步骤、执行日志和视觉检查关联起来。操作失败时，智能体局部修改程序，再检查已满足的要求是否仍然成立。</p></details>
 </li>
 <li>
 <p>Junfeng Zhang, Li Ye, <strong>Min Tang</strong>, Peng Du, Hailong Li, Ruofeng Tong,
       Transformer-based pcurve construction for N-sided hole filling, Computer-Aided Design, Volume 202, 2027, 104172.
       <a href="https://doi.org/10.1016/j.cad.2026.104172">https://doi.org/10.1016/j.cad.2026.104172</a>
 </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对多边孔洞的曲面填补，利用 Transformer 构造定义在曲面参数域中的边界曲线，使补面能够沿预定边界裁剪。</p></details>
 </li>
 </ol>
 <h3 id="2026">2026</h3>
@@ -55,37 +59,47 @@
       <a href="https://min-tang.github.io/gMidSurf/">https://min-tang.github.io/gMidSurf/</a>,
       also at <a href="https://doi.org/10.1016/j.cad.2026.104132">https://doi.org/10.1016/j.cad.2026.104132</a>.
 </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gMidSurf 在 GPU 上并行处理薄壁 CAD 模型中面提取的两个关键步骤：壁面配对和中点生成。算法依次检查法向、重叠范围和距离，逐层淘汰不合适的候选面。</p></details>
 </li>
 <li>
 <p>Li Ye, Xinhang Zhou, Peng Fan, Ruofeng Tong, Hailong Li, Peng Du, and <strong>Min Tang</strong>, MidSurfer: Efficient Mid-surface Abstraction from Variable Thin-walled Models.
       Computer-Aided Design (2026), Volume 190, 103965. <a href="https://min-tang.github.io/MidSurf/">https://min-tang.github.io/MidSurf/</a>,
       also at <a href="https://doi.org/10.1016/j.cad.2025.103965">https://doi.org/10.1016/j.cad.2025.103965</a>.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>同一零件的壁厚可能随位置变化，直接按固定间距寻找相对壁面容易出错。MidSurfer 研究如何实现壁面自动配对与中面提取，为薄壁结构的有限元分析简化模型。</p></details>
 </li>
 <li>
 <p>Xiaolong Yin, Xingyu Lu, Jiahang Shen, Jingzhe Ni, Hailong Li, Ruofeng Tong, <strong>Min Tang</strong>, and Peng Du, RLCAD: Reinforcement Learning Training Gym for Revolution
        Involved CAD Command Sequence Generation. Computer-Aided Design (2026), Volume 192, 104027.
        <a href="https://yinxiaolog.github.io/rlcad.github.io/">https://yinxiaolog.github.io/rlcad.github.io/</a>,
         also at <a href="https://doi.org/10.1016/j.cad.2025.104027">https://doi.org/10.1016/j.cad.2025.104027</a>.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>RLCAD 提供强化学习训练环境，研究智能体如何生成包含旋转成形操作的 CAD 建模指令序列。</p></details>
 </li>
 <li>
 <p>Li Ye, Xinhang Zhou, Xingyu Yang, Peng Fan, Ruofeng Tong, Hailong Li, Peng Du, and <strong>Min Tang</strong>, gMidSurf: Hierarchical GPU-based Mid-surface Abstraction for Thin-walled CAD Models. Proceedings of CVM 2026, April 10-12, 2026, Seoul, South Korea.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍 gMidSurf 分层中面提取方法，重点是如何把薄壁零件的中面计算组织成适合 GPU 并行执行的任务。</p></details>
 </li>
 <li>
 <p>Peng Fan, <strong>Min Tang</strong>, Ruofeng Tong, Lili He, Peng Du, and Hailong Li,  gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Triangulation,
       Proceedings of the ACM SIGGRAPH 2026 Conference Papers, Article 31, 10 pages, 2026. <a href="https://doi.org/10.1145/3799902.3811042">DOI: 10.1145/3799902.3811042</a>.  <a href="https://min-tang.github.io/gCDT/">https://min-tang.github.io/gCDT/</a>
+</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gCDT 在 GPU 上并行构造二维约束 Delaunay 三角剖分。算法在处理大规模点集时保留指定的边界和内部线段，适用于 CAD 网格生成和科学计算。</p></details>
 </li>
 <li>
 <p>Haopeng Fan, <strong>Min Tang</strong>, Leonardo Sacht, Qiang Zou, Ruofeng Tong, and Peng Du, GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes,
       ACM Transactions on Graphics 45(4), Article 47, 12 pages, 2026 (SIGGRAPH 2026 Journal Track). <a href="https://doi.org/10.1145/3811287">DOI: 10.1145/3811287</a>.  <a href="https://min-tang.github.io/GCHD/">https://min-tang.github.io/GCHD/</a>
+</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>GCHD 在 GPU 上用分支定界法计算两个三角网格之间的有向豪斯多夫距离。算法持续更新距离的上下界，即使两个模型非常接近，也能判断结果是否满足给定的误差要求。</p></details>
 </li>
 <li>
 <p>Fengxiao Fan, Jingzhe Ni, Xiaolong Yin, Sirui Wang, Xingyu Lu, Qiang Zou, Ruofeng Tong, <strong>Min Tang</strong>, and Peng Du,
       CADDesigner: Conceptual CAD Model Generation with a General-Purpose Agent, Computer-Aided Design, 198 (September 2026), 104087. <a href="https://doi.org/10.1016/j.cad.2026.104087">DOI: 10.1016/j.cad.2026.104087</a>.
        <a href="https://562590763.github.io/CADDesigner/">https://562590763.github.io/CADDesigner/</a>.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CADDesigner 让通用智能体根据设计要求编写并执行 CAD 建模程序，再根据渲染结果检查和调整形状，支持概念设计阶段的迭代。</p></details>
 </li>
 <li>
 <p>Ming Liu, Yifan Huo, Junhong Zheng, <strong>Min Tang</strong>, Lili He, CGMDN: Collaborative-guided active generation for denoising multimodal recommendation,
 Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/10.1016/j.knosys.2026.117315">https://doi.org/10.1016/j.knosys.2026.117315</a>.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在多模态推荐中利用用户与物品之间的协同信息引导内容生成，减少无关信息对推荐结果的干扰。</p></details>
 </li>
 
 </ol>
@@ -94,6 +108,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Xiaorui Chen, Mengfei Yang, Gao Zhang, Wu Zhang, Jing Peng, Zheng Gu, Xiangjin Deng, Liuzhi Yang, Fei Yang, Yun Yang, Shouqian Sun, Ruofeng Tong, and <strong>Min Tang</strong>, 3D point cloud matching based selfie generation for Chang’e-5. Journal of Computer Science and Technology, 40(1): 85−98, Jan. 2025. <a href="https://jcst.ict.ac.cn/article/doi/10.1007/s11390-024-3667-6">DOI: 10.1007/s11390-024-3667-6</a></p>
 <p>陈潇瑞, 杨孟飞, 张高, 张伍, 彭兢, 顾征, 邓湘金, 杨柳枝, 杨飞, 杨赟, 孙守迁, 童若锋, <strong>唐敏</strong>. 基于三维匹配的嫦娥五号全景图拼接算法[J]. 计算机科学技术学报, 2025, 40(1): 85-98.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何匹配不同视角下的三维点云，为嫦娥五号任务中的自拍图像生成提供空间对应关系。</p></details>
 </li>
 
 </ol>
@@ -102,9 +117,11 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Peng Fan, Wei Wang, Ruofeng Tong, Hailong Li, and <strong>Min Tang</strong>, gDist: Efficient Distance Computation between 3D Meshes on GPU, In SIGGRAPH Asia 2024 Conference Papers (SA '24). Association for Computing Machinery, New York, NY, USA, Article 71, 1–11. <a href="https://doi.org/10.1145/3680528.3687619">https://doi.org/10.1145/3680528.3687619</a>,
 	    also at <a href="https://arxiv.org/abs/2411.11244">https://arxiv.org/abs/2411.11244</a> and <a href="https://min-tang.github.io/gDist/">https://min-tang.github.io/gDist/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>gDist 利用 GPU 并行计算三维网格间的最小和最大距离，可用于判断物体间隙和空间范围。</p></details>
 </li>
 <li>
 <p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Shuangcai Yang, Yao Li, Bailin An, Qilong Kou, CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network, Computational Visual Media (Proceedings of CVM 2023), 10, 471–485, 2024. <a href="https://link.springer.com/article/10.1007/s41095-023-0344-6">https://link.springer.com/article/10.1007/s41095-023-0344-6</a> (also at <a href="https://min-tang.github.io/CTSN/">https://min-tang.github.io/CTSN/</a>)</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CTSN 利用双流蒙皮网络分别学习衣物的整体形变和局部褶皱，根据骨骼姿态预测服装的三维形状。方法也适用于非人形的骨骼角色。</p></details>
 </li>
 
 </ol>
@@ -112,15 +129,19 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Bailin An, Shuangcai Yang, Yao Li, Qilong Kou, D-Cloth: Skinning-based Cloth Dynamic Prediction with a Three-stage Network, Computer Graphics Forum, 42(7): e14937, (Proceedings of Pacific Graphics 2023), 2023. (<a href="https://min-tang.github.io/DCloth/">https://min-tang.github.io/DCloth/</a>)</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>D-Cloth 将布料形变分为静态形状、大尺度动态变化和细小褶皱三个部分，用基于蒙皮的三阶段网络逐步预测服装随角色运动产生的变化。</p></details>
 </li>
 <li>
 <p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Ruofeng Tong, Shuangcai Yang, Yao Li, Bailin An, Qilong Kou, CTSN: Predicting Cloth Deformation for Skeleton-based Characters with a Two-stream Skinning Network, accepted by Computational Visual Media (Proceedings of CVM 2023), 2023. <a href="https://arxiv.org/abs/2305.18808">https://arxiv.org/abs/2305.18808</a> (also at <a href="https://min-tang.github.io/CTSN/">https://min-tang.github.io/CTSN/</a>)</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍如何用两条网络分支处理骨骼驱动的角色与服装之间的关系，从角色姿态推断布料形变。</p></details>
 </li>
 <li>
 <p>Diqiong Jiang, Dan Song, Ruofeng Tong, <strong>Min Tang</strong>, StyleIPSB: Identity-Preserving Semantic Basis of StyleGAN for High Fidelity Face Swapping, Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023, pp. 352-361. <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Jiang_StyleIPSB_Identity-Preserving_Semantic_Basis_of_StyleGAN_for_High_Fidelity_Face_CVPR_2023_paper.pdf">pdf</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>StyleIPSB 在 StyleGAN 的表示空间中寻找与身份有关的语义基，用于换脸时保留目标身份特征。</p></details>
 </li>
 <li>
 <p>Diqiong Jiang, Yiwei Jin, Fang-Lue Zhang, Zhe Zhu, Yun Zhang, Ruofeng Tong, <strong>Min Tang</strong>: Sphere Face Model: A 3D morphable model with hypersphere manifold latent space using joint 2D/3D training. Comput. Vis. Media 9(2): 279-296 (2023)</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将二维图像与三维形状联合用于训练，在超球面潜在空间中表示可变形的三维人脸。</p></details>
 </li>
 
 </ol>
@@ -129,15 +150,19 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Xiaorui Chen, <strong>Min Tang</strong>, Cheng Li, Dinesh Manocha, Ruofeng Tong, BADF: Bounding Volume Hierarchies Centric Adaptive Distance Field Computation for Deformable Objects on GPUs, Journal of Computer Science and Technology, 37(3): 731-740, May 2022. <a href="https://min-tang.github.io/Data/badf-cxr2022.pdf">https://min-tang.github.io/Data/badf-cxr2022.pdf</a> </p>
 <p>陈潇瑞, <strong>唐敏</strong>, 李澄, Dinesh Manocha, 童若锋. 以BVH为中心的基于GPU的可变形物体距离场构建算法[J]. 计算机科学技术学报, 2022, 37(3): 731-740. </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>BADF 借助包围体层次结构为变形物体自适应地计算距离场，在不同区域安排不同精度的距离计算。</p></details>
 </li>
 <li>
 <p>Yudi Li, <strong>Min Tang</strong>, Yun Yang, Zi Huang, Ruofeng Tong, Shuangcai Yang, Yao Li, Dinesh Manocha, N-Cloth: Predicting 3D Cloth Deformation with Mesh-Based Networks, Computer Graphics Forum, 41(2): 547-558 (Proceedings of Eurographics 2022), 2022. <a href="https://min-tang.github.io/NCloth/">https://min-tang.github.io/NCloth/</a> (also at <a href="https://arxiv.org/abs/2112.06397">https://arxiv.org/abs/2112.06397</a>)</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>N-Cloth 用网格神经网络预测布料与障碍物相互作用时的三维形变。布料和障碍物都用三角网格表示，无需固定网格拓扑。</p></details>
 </li>
 <li>
 <p>Diqiong Jiang, Yiwei Jin, Fang-Lue Zhang, Yu-Kun Lai, Risheng Deng, Ruofeng Tong, <strong>Min Tang</strong>, Reconstructing Recognizable 3D Face Shapes based on 3D Morphable Models,  Computer Graphics Forum, 41: 348-364, 2022. <a href="https://doi.org/10.1111/cgf.14513">https://doi.org/10.1111/cgf.14513</a>, also at <a href="https://arxiv.org/abs/2104.03515">https://arxiv.org/abs/2104.03515</a>.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用三维可变形人脸模型重建面部几何，关注重建形状能否保留足以辨认个人身份的特征。</p></details>
 </li>
 <li>
 <p>潘云鹤， 童若锋，耿卫东，<strong>唐敏</strong>，童欣，计算机图形学：原理、方法及应用（第4版），高等教育出版社，2022年7月，ISBN：9787040582505。</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>《计算机图形学：原理、方法及应用》第四版，系统介绍计算机图形学的基本原理、算法及应用。</p></details>
 </li>
 
 </ol>
@@ -145,8 +170,10 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>张智宇,朱昶安,<strong>唐敏</strong>,童若锋.数据驱动的地外星表通行性分析及数据集生成方法[J].武汉大学学报(信息科学版),2021,46(09):1362-1369+1385.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>面向地外星表探测，研究如何生成地形数据集，并从数据中分析不同区域是否适合车辆通行。</p></details>
 </li><li>
 <p>Guoqiang Liu, Dan Song, Ruofeng Tong, <strong>Min Tang</strong>, Toward Realistic Virtual Try-on Through Landmark Guided Shape Matching.  Proceedings of the AAAI Conference on Artificial Intelligence, 35(3), 2118-2126, 2021. <a href="https://ojs.aaai.org/index.php/AAAI/article/view/16309">https://ojs.aaai.org/index.php/AAAI/article/view/16309</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用人体与服装上的关键点引导形状匹配，让虚拟试穿中的衣物轮廓更贴合人体姿态。</p></details>
 </li>
 
 </ol>
@@ -154,12 +181,15 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Cheng Li, <strong>Min Tang</strong>, Ruofeng Tong, Ming Cai, Jieyi Zhao, Dinesh Manocha, P-Cloth: Interactive Cloth Simulation on Multi-GPU Systems using Dynamic Matrix Assembly and Pipelined Implicit Integrators, ACM Transactions on Graphics, 39(6), Article 108 (December 2020), 15 pages (Proc. of ACM SIGGRAPH Asia), 2020.  <a href="https://min-tang.github.io/PCloth/">https://min-tang.github.io/PCloth/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>P-Cloth 将布料仿真分配到多块 GPU 上，通过动态组装系统矩阵和流水线式隐式积分，加快高分辨率布料的交互仿真。</p></details>
 </li>
 <li>
 <p>Xinlei Wang*, Minchen Li* (equal contribution), Yu Fang, Xinxin Zhang, Ming Gao, <strong>Min Tang</strong>, Danny M. Kaufman, Chenfanfu Jiang, Hierarchical Optimization Time Integration for CFL-rate MPM Stepping, ACM Transactions on Graphics, 39(3), Article 21 (April 2020), 16 pages.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把物质点法的时间推进写成分层优化问题，研究如何按 CFL 条件所对应的时间步长推进仿真。</p></details>
 </li>
 <li>
 <p>Xinlei Wang*, Yuxing Qiu* (equal contribution), Stuart R. Slattery, Yu Fang, Minchen Li, Song-Chun Zhu, Yixin Zhu, <strong>Min Tang</strong>, Dinesh Manocha, Chenfanfu Jiang, A Massively Parallel and Scalable Multi-GPU Material Point Method, ACM Transactions on Graphics, 39(4), Article 30 (July 2020), 15 pages. (Proc. of ACM SIGGRAPH), 2020. </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在多块 GPU 之间组织物质点与网格的计算，使物质点法能够处理更大规模的仿真。</p></details>
 </li>
 
 </ol>
@@ -167,6 +197,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Chengyang Li, Dan Song, Ruofeng Tong, <strong>Min Tang</strong>, Illumination-aware faster R-CNN for robust multispectral pedestrian detection, Pattern Recognition, Volume 85, 2019, 161-171.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>让 Faster R-CNN 根据光照条件利用不同光谱的图像信息，改善昼夜环境下的行人检测。</p></details>
 </li>
 
 </ol>
@@ -174,24 +205,31 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Tongtong Wang, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, I-Cloth: Incremental Collision Handling for GPU-Based Interactive Cloth Simulation, ACM Transactions on Graphics, 37(6), Article 204 (November 2018), 10 pages (Proc. of ACM SIGGRAPH Asia), 2018. <a href="https://min-tang.github.io/ICloth/">https://min-tang.github.io/ICloth/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>I-Cloth 利用碰撞响应求解器相邻迭代之间的时空连续性，增量更新需要处理的接触信息，减少 GPU 布料仿真中的重复计算。</p></details>
 </li>
 <li>
 <p>Zhendong Wang, Longhua Wu, Marco Fratarcangeli, <strong>Min Tang</strong>, and Huamin Wang, Parallel Multigrid for Nonlinear Cloth Simulation, Computer Graphics Forum, 37(7): 131-141, (Proceedings of Pacific Graphics 2018, Best Paper Award), 2018.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>使用并行多重网格方法，在不同分辨率上求解非线性布料仿真中的方程。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Zhongyuan Liu, Ruofeng Tong, and Dinesh Manocha, PSCC: Parallel Self-Collision Culling with Spatial Hashing on GPUs, Proc. ACM Comput. Graph. Interact. Tech. 1, 1, Article 18 (July 2018), 18:1-18. <a href="https://min-tang.github.io/PSCC/">https://min-tang.github.io/PSCC/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>PSCC 结合法向锥和空间哈希，在 GPU 上并行筛选可能发生自碰撞的网格区域，减少需要逐对检查的三角形数量。</p></details>
 </li>
 <li>
 <p>Xinlei Wang, <strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Efficient BVH-based Collision Detection Scheme with Ordering and Restructuring, Computer Graphics Forum, 37(2): 227-237, (Proceedings of Eurographics 2018), 2018. <a href="https://min-tang.github.io/BVH-OR/">https://min-tang.github.io/BVH-OR/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>BVH-OR 记录包围体层次树的遍历前沿，跟踪模型变形后树结构的变化。算法据此重新排序和调整树结构，改善 GPU 的缓存利用率，支持物体间碰撞与自碰撞检测。</p></details>
 </li>
 <li>
 <p>Tongtong Wang, <strong>Min Tang</strong>, Zhendong Wang, and Ruofeng Tong, Accurate Self-Collision Detection Using Enhanced Dual-Cone Method, Computers &amp; Graphics, 73, 70-79, 2018. <a href="https://min-tang.github.io/DCC/">https://min-tang.github.io/DCC/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>DCC 改进了基于法向锥的双锥检测方法，用于判断变形三角网格是否与自身相交。它既能检查某一时刻的状态，也能检测整个运动区间内的碰撞。</p></details>
 </li>
 <li>
 <p>Jiang Du, Dan Song, Yan-Long Tang, Ruofeng Tong, <strong>Min Tang</strong>, "Edutainment 2017" a visual and semantic representation of 3D face model for reshaping face in images. J. Vis. 21(4): 649-660 (2018).</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将三维人脸模型的外观与语义特征联系起来，让人脸形状编辑能够对应可理解的面部属性。</p></details>
 </li>
 <li>
 <p>Chengyang Li, Dan Song, Ruofeng Tong, <strong>Min Tang</strong>, Multispectral Pedestrian Detection via Simultaneous Detection and Segmentation. BMVC 2018: 225.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>联合训练行人检测与图像分割任务，利用多光谱图像中的轮廓和区域信息定位行人。</p></details>
 </li>
 
 </ol>
@@ -199,15 +237,19 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Tongtong Wang, Zhihua Liu, <strong>Min Tang</strong>, Ruofeng Tong, and Dinesh Manocha, Efficient and Reliable Self-Collision Culling using Unprojected Normal Cones, Computer Graphics Forum, 36(8), 487-498, 2017. <a href="https://min-tang.github.io/SCC/">https://min-tang.github.io/SCC/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用未投影的法向锥描述曲面片上法向的分布，快速排除不存在自碰撞的区域。</p></details>
 </li>
 <li>
 <p>Juntao Ye, Guanghui Ma, Liguo Jiang, Lan Chen, Jituo Li, Gang Xiong, Xiaopeng Zhang, and <strong>Min Tang</strong>, A Unified Cloth Untangling Framework Through Discrete Collision Detection, Computer Graphics Forum (Proceedings of Pacific Graphics 2017), 36(7), 217-228, 2017.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>从离散碰撞检测得到的交叠信息出发，处理布料已经发生穿插时如何解开纠缠的问题。</p></details>
 </li>
 <li>
 <p>Jiang Du, Yanjing Wu, Dan Song, Ruofeng Tong, and <strong>Min Tang</strong>, Replacement of Facial Parts in Images. AniNex 2017: 114-129.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在图像中替换眼、鼻等局部面部区域，并使替换部分与原有面部协调。</p></details>
 </li>
 <li>
 <p>Dan Song, Ruofeng Tong, Jian Chang, Tongtong Wang, Jiang Du, <strong>Min Tang</strong>, and Jian J. Zhang, Clothes Size Prediction from Dressed-Human Silhouettes. AniNex 2017: 86–98. </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>从穿衣人体的外轮廓估计服装尺码，研究外形信息与尺码之间的关系。</p></details>
 </li>
 
 </ol>
@@ -215,21 +257,27 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p>Dan Song, Ruofeng Tong, Jian Chang, Xiaosong Yang, <strong>Min Tang</strong>, and Jian Jun Zhang, 3D Body Shapes Estimation from Dressed-human Silhouettes, Computer Graphics Forum (Proceedings of Pacific Graphics 2016), 35(7), 147-156, 2016. <a href="http://give.zju.edu.cn/en/memberIntro/paper/PG2016/">http://give.zju.edu.cn/en/memberIntro/paper/PG2016/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>根据穿衣人体的二维剪影推断衣物遮挡下的三维人体形状。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Huamin Wang, Le Tang, Ruofeng Tong, and Dinesh Manocha, CAMA: Contact-Aware Matrix Assembly with Unified Collision Handling for GPU-based Cloth Simulation, Computer Graphics Forum, 35(2): 511–521, (Proceedings of Eurographics 2016), 2016. <a href="https://gamma.cs.unc.edu/CAMA/">https://gamma.cs.unc.edu/CAMA/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>CAMA 针对高分辨率、多层布料的接触问题，在 GPU 上并行组装动力学系统矩阵，将接触信息纳入矩阵组装过程，统一处理布料仿真中的碰撞。</p></details>
 </li>
 <li>
 <p>Zhendong Wang, Tongtong Wang, <strong>Min Tang</strong>, and Ruofeng Tong, Efficient and robust strain limiting and treatment of simultaneous collisions with semidefinite programming, Computational Visual Media, 2(2): 119–130, (Proceedings of CVM 2016), 2016.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将布料的拉伸限制和同时发生的多处碰撞写成半定规划问题，联合求解相互影响的约束。</p></details>
 </li>
 <li>
 <p>Ke-Li Cheng, Xuan Ju, Ruo-Feng Tong, <strong>Min Tang</strong>, Jian Chang, and Jian-Jun Zhang, A Linear Approach for Depth and Colour Camera Calibration Using Hybrid Parameters, Journal of Computer Science and Technology, 31(3): 479–488, (Proceedings of CVM 2016), 2016.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>采用混合参数表示，在线性求解框架中标定深度相机和彩色相机的成像关系。</p></details>
 </li>
 <li>
 <p>Yanlong Tang, Ruofeng Tong, <strong>Min Tang</strong>, and Yu Zhang, Depth Incorporating with Color Improves Salient Object Detection, The Visual Computer, 32(1): 111-121, 2016.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>结合深度和彩色信息，利用前后景的空间差异定位图像中的显著物体。</p></details>
 </li>
 <li>
 <p>Guiping Qian, <strong>Min Tang</strong>, Ruofeng Tong, Xiaohong Zhang, and Ruifang Pan, Interactive Mesh Cloning Driven by Boundary Loop, The Visual Computer, 32(4): 513-521, 2016.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以选定的边界环为引导，将一处网格的局部形状复制到另一处，并处理连接边界。</p></details>
 </li>
 
 </ol>
@@ -239,9 +287,11 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <p>
     Zhendong Wang, <strong>Min Tang</strong>, Ruofeng Tong, and Dinesh Manocha, TightCCD: Efficient and Robust Continuous Collision Detection using Tight Error Bounds, Computer Graphics Forum, 34(7): 289-298, (Proc. of Pacific Graphics), 2015. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a>
 </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>TightCCD 为连续碰撞检测中的数值计算建立紧致的误差界，帮助判断接近接触时的检测结果是否可靠。</p></details>
 </li>
 <li>
 <p>Ke-Li Cheng, Ruo-feng Tong, <strong>Min Tang</strong>, Michel Sarkis, and Jingye Qian, Parametric Human Body Reconstruction Based on Sparse Key Points, IEEE Transactions on Visualization and Computer Graphics, 2015, 22(11): 2467-2479.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>用少量人体关键点约束参数化人体模型，恢复完整的三维人体外形。</p></details>
 </li>
 
 </ol>
@@ -249,9 +299,11 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Ruofeng Tong, Zhendong Wang, and Dinesh Manocha, Fast and Exact Continuous Collision Detection with Bernstein Sign Classification, ACM Transactions on Graphics, 33(6), Article 186 (November 2014), 8 pages (Proc. of ACM SIGGRAPH Asia), 2014. <a href="https://gamma.cs.unc.edu/BSC/">https://gamma.cs.unc.edu/BSC/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过分析 Bernstein 多项式系数的符号，对运动几何元素之间的连续碰撞作精确判定。</p></details>
 </li>
 <li>
 <p>Feng Wang, Lanfen Lin, and <strong>Min Tang</strong>, A New Sketch-based 3D Model Retrieval Approach by using Global and Local Features, Graphical Models, Vol. 76, No. 3, pp.128-139, May 2014.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>同时比较草图的整体轮廓与局部特征，从三维模型库中检索与手绘草图相似的形状。</p></details>
 </li>
 
 </ol>
@@ -259,12 +311,15 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Ruofeng Tong, Rahul Narain, Chang Meng, and Dinesh Manocha, A GPU-based Streaming Algorithm for High-Resolution Cloth Simulation, Computer Graphics Forum, 32(7): 21–30, (Proceedings of Pacific Graphics 2013), 2013. <a href="https://gamma.cs.unc.edu/gcloth/">https://gamma.cs.unc.edu/gcloth/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将高分辨率布料仿真组织成适合 GPU 流式处理的计算任务，支持细密布料网格的动态模拟。</p></details>
 </li>
 <li>
 <p>Ruofeng Tong, Di Xie, and <strong>Min Tang</strong>, Upper Body Human Detection and Segmentation in Low Contrast Video, IEEE Transactions on Circuits and Systems for Video Technology, 23(9): 1502-1509, 2013.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在人物与背景对比度较低的视频中定位人体上半身，并分割出对应的图像区域。</p></details>
 </li>
 <li>
 <p>Peng Du, <strong>Min Tang</strong>, and Ruofeng Tong, Optimized Space Decomposition Algorithm for Parallel Continuous Collision Detection, 한국 CDE 학회 국제학술발표 논문집, 2013.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过改进空间划分方式，把连续碰撞检测中的候选对分配给并行计算单元。</p></details>
 </li>
 
 </ol>
@@ -272,36 +327,46 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, Miguel A. Otaduy, and Ruofeng Tong, Continuous Penalty Forces, ACM Transactions on Graphics, 31(4), Article 107 (July 2012), 9 pages (Proc. of ACM SIGGRAPH). 2012. <a href="https://gamma.cs.unc.edu/CPF/">https://gamma.cs.unc.edu/CPF/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究怎样在连续时间内计算接触罚力，使运动过程中的碰撞信息参与动力学响应。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Jieyi Zhao, Ruofeng Tong, and Dinesh Manocha, GPU accelerated Convex Hull Computation, Computers &amp; Graphics, 36(5): 498–506, (Proceedings of SMI 2012), 2012. <a href="https://doi.org/10.1016/j.cag.2012.03.015">DOI: 10.1016/j.cag.2012.03.015</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用 GPU 并行构造包围输入点集的最小凸集，即凸包。</p></details>
 </li>
 <li>
 <p>Peng Du, <strong>Min Tang</strong>, and Ruofeng Tong, Fast Continuous Collision Culling with Deforming Non-collinear Filters, Computer Animation and Virtual Worlds, 23(3-4):375-383, (Proceedings of CASA 2012), 2012. <a href="http://give.zju.edu.cn/NCF/">http://give.zju.edu.cn/NCF/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用运动中几何元素保持非共线的条件，提前排除不可能发生接触的候选情形。</p></details>
 </li>
 <li>
 <p>Xiaohong Zhang, <strong>Min Tang</strong>, Zhicheng Jiang, and Ruofeng Tong, Video Fusion Oriented Object Motion Removing, Journal of Computational Information Systems, 8(6): 2317- 2324, 2012.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对多段视频融合时运动物体造成的不一致，研究如何从画面中去除对象运动的影响。</p></details>
 </li>
 <li>
 <p>Xiaohong Zhang, <strong>Min Tang</strong>, and Ruofeng Tong, Robust super resolution of compressed video, The Visual Computer, 28(12): 1167-1180, 2012.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究在压缩失真存在时，如何从低分辨率视频恢复更丰富的空间细节。</p></details>
 </li>
 <li>
 <p>Jieyi Zhao, <strong>Min Tang</strong>, and Ruofeng Tong, Connectivity-based segmentation for GPU-accelerated mesh decompression. Journal of Computer Science and Technology, 27(6): 1110-1118, Nov. 2012.</p>
 <p>赵杰伊, <strong>唐敏</strong>, 童若锋. 针对GPU并行解压缩的网格拓扑分块算法[J]. 计算机科学技术学报, 2012, 27(6): 1110-1118.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>依据网格的连接关系划分解码任务，使多个网格区域可以在 GPU 上并行解压。</p></details>
 </li>
 <li>
 <p>Peng Du, <strong>Min Tang</strong>, Chang Meng, Ruofeng Tong, Lanfen Lin, A fluid/cloth coupling method for high velocity collision simulation. VRCAI 2012: 309-314.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究流体高速撞击布料时的双向作用，将流体运动与布料形变放在同一仿真过程中处理。</p></details>
 </li>
 <li>
 <p>Jieyi Zhao, <strong>Min Tang</strong>, Ruofeng Tong, Mesh Segmentation for Parallel Decompression on GPU. CVM 2012: 83-90.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将压缩网格拆分成可并行处理的部分，让 GPU 同时解码多个区域。</p></details>
 </li>
 <li>
 <p>Zhao, Jie-Yi, <strong>Min Tang</strong>, and Ruofeng Tong, CUDA based shadow volume algorithm for subdivision surfaces, Journal of Zhejiang University. Engineering Science 46, 7 (2012): 1301-1306.</p>
 <p>赵杰伊, <strong>唐敏</strong>, 童若锋. 基于 CUDA 的细分曲面阴影体算法. 浙江大学学报: 工学版 46.7 (2012): 1301-1306.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在 CUDA 上为细分曲面构造阴影体，用几何遮挡关系判断场景中哪些位置处于阴影内。</p></details>
 </li>
 <li>
 <p>Xie, Di, Ruofeng Tong, <strong>Min Tang</strong>, and Yang Feng, Distinguishable method for video fire detection, Journal of Zhejiang University. Engineering Science 46, 4 (2012): 698-704.</p>
 <p>谢迪, 童若锋, <strong>唐敏</strong>, 冯阳. 具有高区分度的视频火焰检测方法. 浙江大学学报: 工学版. 2012;46(4):698-704.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究视频中火焰与相似视觉现象的判别问题，用于自动火灾检测。</p></details>
 </li>
 
 </ol>
@@ -309,22 +374,28 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, Sung-Eui Yoon, Peng Du, Jae-Pil Heo, and Ruo-Feng Tong. 2011. VolCCD: Fast continuous collision culling between deforming volume meshes. ACM Transactions on Graphics, 30(5), Article 111 (October 2011), 15 pages. <a href="https://gamma.cs.unc.edu/volccd/">https://gamma.cs.unc.edu/volccd/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>VolCCD 面向随时间变形的体网格，提前排除整个时间步内不可能相撞的网格区域。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, Jiang Lin, and Ruofeng Tong, Collision-Streams: Fast GPU-based Collision Detection for Deformable Models, In Proceedings of ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (i3D 2011), San Francisco, CA, Feb. 18-20, 2011. <a href="https://gamma.cs.unc.edu/CSTREAMS/">https://gamma.cs.unc.edu/CSTREAMS/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>Collision-Streams 将变形物体的碰撞检测组织成 GPU 能够并行执行的数据流。</p></details>
 </li>
 <li>
 <p>Du Peng, Tang Min, Tong Ruofeng. Parallel Collision Detection on Multi-core Platform[J]. Journal of Computer-Aided Design &amp; Computer Graphics, 2011, 23(5): 833-838.</p>
 <p>杜鹏, <strong>唐敏</strong>, 童若锋. 多核加速的并行碰撞检测[J]. 计算机辅助设计与图形学学报, 2011, 23(5): 833-838.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将碰撞检测任务分配到多个处理器核心，研究如何并行完成候选筛选与相交判断。</p></details>
 </li>
 <li>
 <p>张小红, <strong>唐敏</strong>, 蒋志成, 童若锋. 面向视频融合的视频对象运动去除. 第五届全国几何设计与计算学术会议论文集, 2011.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>面向视频融合，研究移动对象对合成画面的影响以及相应的运动去除方法。</p></details>
 </li>
 <li>
 <p>潘云鹤；童若锋 ；<strong>唐敏</strong>，计算机图形学：原理、方法及应用（第3版），高等教育出版社，2011年01月，ISBN：9787040322040。</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>《计算机图形学：原理、方法及应用》第三版，介绍图形的计算机表示、处理和绘制方法。</p></details>
 </li>
 <li>
 <p>童若锋，耿卫东，<strong>唐敏</strong>，王强，张宏鑫，计算机图形学，浙江大学出版社，2011年3月，ISBN：9787308083744。</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>《计算机图形学》教材，介绍计算机如何描述几何对象并生成图像。</p></details>
 </li>
 
 
@@ -335,29 +406,36 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Fast Continuous Collision Detection using Deforming Non-Penetration Filters, In Proceedings of ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (i3D 2010), Washington DC, Feb. 19-21, 2010: 7-13. <a href="https://gamma.cs.unc.edu/DNF/">https://gamma.cs.unc.edu/DNF/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用变形过程中仍然成立的非穿透条件，跳过无需精确求交的连续碰撞测试。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, MCCD: Multi-Core collision detection between deformable models using front-based decomposition, Graphical Models, Vol. 72, No. 2, pp.7-23, 2010. <a href="https://gamma.cs.unc.edu/PCD/">https://gamma.cs.unc.edu/PCD/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>MCCD 从包围体层次遍历的前沿划分任务，让多个 CPU 核心协同检测变形物体之间的碰撞。</p></details>
 </li>
 <li>
 <p>Jae-Pil Heo, DukSu Kim, Joon-Kyung Seong, Jeong-Mo Hong, <strong>Min Tang</strong>, and Sung-Eui Yoon, FASTCD: Fracturing-Aware Stable Collision Detection, ACM SIGGRAPH 2010 Posters, SIGGRAPH’10, July 26, 2010 - July 30, 2010. <a href="https://doi.org/10.1145/1836845.1836961">https://doi.org/10.1145/1836845.1836961</a></p>
 <p>Jae-Pil Heo, Duksu Kim, Joon-Kyung Seong, Jeong-Mo Hong, <strong>Min Tang</strong>, Sung-Eui Yoon: FASTCD: fracturing-aware stable collision detection. SIGGRAPH Posters 2010: 108:1</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>FASTCD 研究模型破裂导致几何和拓扑同时变化时，如何稳定地更新碰撞检测所需的数据结构。</p></details>
 </li>
 <li>
 <p>Sheng-hui Liao, Ruo-feng Tong, Jian-Ping Geng, and <strong>Min Tang</strong>, Inhomogeneous volumetric Laplacian deformation for rhinoplasty planning and simulation system, Computer Animation and Virtual Worlds, 21(3,4), pp.331–341, 2010.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>用非均匀体拉普拉斯变形描述不同区域的形变差异，用于鼻部整形方案的几何规划和模拟。</p></details>
 </li>
 <li>
 <p>Tang, Min, Jiang Lin, and Ruo-Feng Tong. Graphics hardware accelerated continuous collision detection between deformable objects. Jisuanji Xuebao(Chinese Journal of Computers) 33.10 (2010): 2022-2030.</p>
 <p><strong>唐敏</strong>，林江，童若锋，图形硬件加速的柔性物体连续碰撞检测，计算机学报，2010,第33卷(第10期),2022-2030.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用图形硬件并行检测柔性物体在相邻时刻之间可能发生的接触，避免只检查端点位置。</p></details>
 </li>
 <li>
 <p>Lin Jiang, Tang Min, Tong Ruofeng. GPU Accelerated Biological Sequence Alignment[J]. Journal of Computer-Aided Design &amp; Computer Graphics, 2010, 22(3): 420-427.</p>
 <p>林江, <strong>唐敏</strong>, 童若锋. GPU加速的生物序列比对[J]. 计算机辅助设计与图形学学报, 2010, 22(3): 420-427.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何将生物序列比对中的计算分配到 GPU 上并行执行。</p></details>
 </li>
 <li>
 <p>
     Xiaofeng Song, <strong>Min Tang</strong>, Deren Chen, Ruofeng Tong: A two step method to recover occluded part of face. ICIS 2010: 169-173.
     </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将面部遮挡区域的恢复分成两个步骤，研究如何依据可见部分补全缺失的人脸信息。</p></details>
 </li>
 
 </ol>
@@ -365,16 +443,20 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
 <li>
 <p><strong>Min Tang</strong>, Sean Curtis, Sung-Eui Yoon, and Dinesh Manocha, ICCD: Interactive Continuous Collision Detection between Deformable Models using Connectivity-Based Culling, IEEE Transactions on Visualization and Computer Graphics, vol. 15, no. 4, pp. 544-557, July/Aug. 2009. <a href="https://gamma.cs.unc.edu/CBC/">https://gamma.cs.unc.edu/CBC/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>ICCD 利用变形网格的连接关系剔除冗余测试，在交互过程中检查两个时刻之间的碰撞。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Dinesh Manocha, and Ruofeng Tong, Multi-Core collision detection between deformable models, Proceedings of 2009 SIAM/ACM Joint Conference on Geometric and Physical Modeling. 2009: 355-360. <a href="https://gamma.cs.unc.edu/PCD/">https://gamma.cs.unc.edu/PCD/</a></p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究多核处理器上变形模型之间的碰撞检测，关注不断变化的几何数据如何并行处理。</p></details>
 </li>
 <li>
 <p>	Shenghui Liao, Ruofeng Tong, <strong>Min Tang</strong>, Computer aided design and evaluation of new anatomic fixation system on entire pelvic model. Symposium on Solid and Physical Modeling 2009: 331-336</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在完整骨盆的几何模型上设计并评估解剖型固定系统，考察固定装置与骨盆形状的匹配关系。</p></details>
 </li>
 <li>
 <p>Tang, Min, Dinesh Manocha, Ruo-Feng Tong. Parallel Collision Detection Between Deformable Objects Using SIMD Instructions. Jisuanji Xuebao(Chinese Journal of Computers) 33.10 (2009): 2042-2051.</p>
 <p><strong>唐敏</strong>, Dinesh Manocha, 童若锋. 基于 SIMD 指令的柔性物体并行碰撞检测. 计算机学报. 2009(10):2042-51.</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用 SIMD 指令同时对多组几何数据执行相同运算，加速柔性物体的碰撞检测。</p></details>
 </li>
 
 </ol>
@@ -383,26 +465,32 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Jieyi, Zhao; Min, Tang; Ruofeng, Tong; Jinxiang, Dong. The Platform of Quick Development of Mobile 3D Game, Proceedings - International Symposium on Computer Science and Computational Technology, ISCSCT 2008, v 2, p 226-229, 2008
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍面向移动设备的三维游戏开发平台，关注如何复用通用功能以缩短开发过程。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Sean Curtis, Sung-Eui Yoon, Dinesh Manocha: Interactive continuous collision detection between deformable models using connectivity-based culling. Symposium on Solid and Physical Modeling 2008: 25-36.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对持续变形的几何模型，研究如何在交互速度下检测整个运动区间内的接触。</p></details>
 </li>
 <li>
 <p><strong>唐敏</strong>，童若锋编著，计算机图形学课程设计，浙江大学出版社，2008年7月。ISBN： 978-7-308-05836-0.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>《计算机图形学课程设计》通过课程实践把图形学算法与程序实现联系起来。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Sung-Eui Yoon, Dinesh Manocha, Adjacency-based culling for continuous collision detection, The Visual Computer,24(7-9), Proceedings of CGI08 (Computer Graphics International), 545-553,2008.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用网格元素之间的邻接关系，减少连续碰撞检测中重复或不必要的候选测试。</p></details>
 </li>
 <li>
 <p>Christian Lauterbach, Sung-Eui Yoon, <strong>Min Tang</strong>, Dinesh Manocha, ReduceM: Interactive and Memory Efficient Ray Tracing of Large Models, Computer Graphics Forum (Proc. EGSR 2008), Vol. 27 Issue 4, 1313-1321, 2008.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>ReduceM 面向大型模型的交互式光线追踪，研究如何降低场景存储的内存开销。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Tong Ruo-Feng, and Dong Jin-Xiang. Graphics processing units based adaptive subdivision. Journal of Zhejiang University: Engineering Science 42.7 (2008): 1145-1149.</p>
 <p><strong>唐敏</strong>，童若锋，董金祥，基于GPU的曲面自适应细分，浙江大学学报（工学版），Vol. 42，No. 7，pp. 1145-1149，2008。</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在 GPU 上按局部需要调整曲面细分程度，将更多几何细节分配给需要精细表达的区域。</p></details>
 </li>
 
 </ol>
@@ -411,14 +499,17 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p><strong>Min Tang</strong>, Shang-Ching Chou, and Jin-Xiang Dong, Conflicts Classification and Solving for Collaborative Feature Modeling, Advanced Engineering Informatics, Elsevier Science, 21(2007), 211-219. ISBN: 1474-0346.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>对多人协同特征建模中的编辑冲突进行分类，并研究各类冲突的处理方法。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Jin-Xiang Dong, Geometry Image-based Shadow Volume Algorithm for Subdivision Surfaces, Proceedings of Computer Graphics International 2007, May 30th-June 2nd, 2007, 21-28, Petrópolis, Brazil.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将细分曲面组织成几何图像，利用这一表示构造投射阴影所需的阴影体。</p></details>
 </li>
 <li>
 <p>Rong-Qin Chen, <strong>Min Tang</strong>, Jin-Xiang Dong, Non-Photorealistic Rendering in Customizable Styles for Mobile Collaboration, Proceedings of The 11th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2007), April 26-28, 2007, Melbourne, Australia, 139-144. ISBN: 1-4244-0963-2.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>面向移动协作中的图形交流，研究如何让用户自定义场景的非真实感绘制风格。</p></details>
 </li>
 
 </ol>
@@ -427,6 +518,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p><strong>Min Tang</strong>, Jinxiang Dong, Shang-Ching Chou, Real-Time Shadow Volume Algorithm for Subdivision Surface Based Models. Proceedings of Computer Graphics International 2006: 538-545.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对细分曲面随细分层次变化的特点，研究如何实时生成阴影体。</p></details>
 </li>
 <li>
 <p>
@@ -435,6 +527,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <p>
         <strong>唐敏</strong>，英正明，董金祥，实时Web图形应用中的选择性场景传输，计算机集成制造系统，12(04)。
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在基于 Web 的实时图形应用中选择需要传送的场景内容，减少无关数据传输。</p></details>
 </li>
 <li>
 <p>
@@ -443,17 +536,20 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <p>
         黄通浪，<strong>唐敏</strong>，董金祥，一种快速精确的连续碰撞检测算法，浙江大学学报:工学版40(6),1051-1055。
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究刚体在平移和旋转过程中何时发生接触，兼顾连续碰撞检测的速度与精度。</p></details>
 </li>
 <li>
 <p>
         冯中心，<strong>唐敏</strong>，董金祥，卡通风格雨的实时模拟，计算机辅助设计与图形学学报18(12),1806-1811。
 
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何实时表现卡通画面中雨滴的外形、分布与运动。</p></details>
 </li>
 <li>
 <p>
         王翱宇，<strong>唐敏</strong>，童若锋，董金祥，非真实感绘制中轮廓线检测技术综述，计算机应用与软件23(5),102-104。
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>梳理非真实感绘制中的轮廓线检测方法，讨论如何提取能够表达物体外形的线条。</p></details>
 </li>
 
 </ol>
@@ -462,61 +558,74 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <li>
 <p>Zhong-Xin Feng, <strong>Min Tang</strong>, Jinxiang Dong, Shang-Ching Chou:Real-time rain simulation in cartoon style. Proceedings of CAD/Graphics 2005: 6
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍用于卡通动画的实时降雨模拟方法，关注风格化雨景随时间的变化。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Shang-Ching Chou, Jinxiang Dong, Concurrency conflicts solving for collaborative feature modeling. CSCWD (1) 2005: 50-55
 
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究协同建模中多个用户同时编辑同一设计所引起的冲突及其消解。</p></details>
 </li>
 <li>
 <p>Rong-Qin Chen, <strong>Min Tang</strong>, Jinxiang Dong, Shang-Ching Chou:An Effective Approach to Compression and Transmission of Feature-Based Models. CSCWD (Selected papers) 2005: 424-433
 
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>围绕特征模型的网络交换，研究如何压缩建模数据并在接收端传递特征信息。</p></details>
 </li>
 <li>
 <p>Zhong-Xin Feng, <strong>Min Tang</strong>, Jinxiang Dong, Shang-Ching Chou:Real-time rendering of raining animation based on the graphics hardware acceleration. CSCWD (2) 2005: 734-739
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用图形硬件加速雨景动画的生成与绘制，使降雨效果能够实时更新。</p></details>
 </li>
 <li>
 <p>Rong-Qin Chen, <strong>Min Tang</strong>, Jinxiang Dong, Shang-Ching Chou:Model compression and transmission in collaborative CAD. CSCWD (1) 2005: 582-587</p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对协同 CAD 中参与者之间的模型共享，研究几何数据的压缩和传输。</p></details>
 </li>
 <li>
 <p>Wen Peng, Ruofeng Tong, <strong>Min Tang</strong>, Jinxiang Dong:A parallel algorithm of polygons packing based on ant colony. CSCWD (2) 2005: 846-851
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将多边形零件的摆放看作组合搜索问题，使用并行蚁群算法寻找节省材料的排布方式。</p></details>
 </li>
 <li>
 <p><strong>Min Tang</strong>, Jinxiang Dong, Simulated Annealing Genetic Algorithm for Surface Intersection. Proceedings of ICNC 2005: 48-56.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>结合遗传搜索与模拟退火，在曲面参数空间中寻找两个曲面相交的位置。</p></details>
 </li>
 <li>
 <p>
         Wen Peng, Ruofeng Tong, <strong>Min Tang</strong>, Jinxiang Dong: Ant Colony Search Algorithms for Optimal Packing Problem. Proceedings of ICNC 2005: 1229-1238.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>用蚁群搜索逐步构造并比较排样方案，寻找更充分利用给定空间的物件布局。</p></details>
 </li>
 <li>
 <p>
         <strong>Min Tang</strong>, Shang-Ching Chou, Jin-Xiang Dong, GPU based Non-Invasive Stylized Rendering,  한국 CDE 학회 국제학술발표 논문집, 2005.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用 GPU 为现有图形应用添加风格化绘制效果，尽量减少对原应用绘制流程的修改。</p></details>
 </li>
 <li>
 <p>
         Tong-Lang Huang, <strong>Min Tang</strong>, Ruo-Feng Tong, Jin-Xiang Dong, Fast Continuous Collision Detection using Graphics Hardware, 한국 CDE 학회 국제학술발표 논문집, 2005.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把运动物体之间的连续碰撞测试映射到图形硬件上并行执行。</p></details>
 </li>
 <li>
 <p>
         <strong>唐敏</strong>, 董金祥, GPU 上的非侵入式风格化渲染. 计算机辅助设计与图形学学报, 2025;17(12):2613-2618.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在不改动原应用核心代码的情况下，通过 GPU 改变画面的视觉风格。</p></details>
 </li>
 <li>
 <p>
         <strong>唐敏</strong>, 董金祥. 多客户协同特征造型系统中的冲突解决. 计算机辅助设计与图形学学报. 2005;17(6):1139-45.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>分析多客户端同时修改特征模型时的操作冲突，研究如何保持各端模型一致。</p></details>
 </li>
 <li>
 <p>
         吴健, 蔡铭, <strong>唐敏</strong>, 董金祥. 网络制造中 Web Service 的服务质量模糊排序方法. 计算机辅助设计与图形学学报. 2005;17(7):1593-9.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把网络制造中的多项服务质量指标纳入模糊排序，为选择 Web 服务提供依据。</p></details>
 </li>
 <li>
 <p>
@@ -525,6 +634,7 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <p>
         Ou-Yang YX, Tang M, Liu SL, Dong JX. Combined BFGS-chaos method for solving geometric constraint. Zhejiang Daxue Xuebao(Gongxue Ban)/Journal of Zhejiang University(Engineering Science). 2005;39(9):1334-8.
       </p>
+<details lang="zh-CN" class="intro"><summary>中文简介</summary><p>结合 BFGS 局部优化与混沌搜索，求解由几何约束形成的非线性方程。</p></details>
 </li>
 
 </ol>
@@ -532,230 +642,298 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
 <ol>
       <li>
             <p>HF Shi, <strong>Min Tang</strong>, SC Chou, JX Dong, "GridCAD: A Collaborative CAD System Based on Grid Computing, " ComputerAided Design and Applications 1, 339-348, 2004.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>GridCAD 将网格计算资源用于协同 CAD，使分布在不同地点的设计者能够共享建模能力。</p></details>
+</li>
       <li>
             <p>Songhua Xu, <strong>Min Tang</strong>, Francis C. M. Lau, Yunhe Pan, Virtual hairy brush for painterly rendering. Graphical Models. 66 (5): 263-302 (2004)</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>模拟毛笔的笔毫与画面接触时形成的笔触，用于生成具有手绘质感的图像。</p></details>
+</li>
       <li>
             <p>Xiaofeng Mi, <strong>Min Tang</strong>, Jinxiang Dong, Droplet: A Virtual Brush Model to Simulate Chinese Calligraphy and Painting. J. Comput. Sci. Technol. 19 (3): 393-404 (2004)</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>Droplet 用虚拟毛笔模型表现中国书画中笔锋运动造成的笔画形态变化。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Zhengming Ying, Shang-Ching Chou, Jinxiang Dong, Real-Time Selective Scene Transfer. CSCWD (Selected papers)2004: 299-308.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究实时图形系统中如何选择和传输部分场景，使接收方及时取得当前需要的内容。</p></details>
+</li>
       <li>
             <p>Ao-yu Wang, <strong>Min Tang</strong>, Jinxiang Dong, A survey of silhouette detection techniques for non-photorealistic rendering. ICIG 2004: 434-437.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>综述非真实感绘制中的轮廓检测技术，比较从几何模型或图像中提取轮廓的思路。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Shang-Ching Chou, Jinxiang Dong, Collaborative virtual environment for feature based modeling. VRCAI 2004: 120-126.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>为特征建模构建共享虚拟环境，使多位参与者能够在同一设计场景中协作。</p></details>
+</li>
       <li>
             <p>Liu Sheng-Li, <strong>Min Tang</strong>, Chou Shang-Ching and Dong Jin-Xiang, Solving geometric constraints with niche genetic simulated annealing algorithm, 8th International Conference on Computer Supported Cooperative Work in Design, Xiamen, China, 2004, pp. 679-684 Vol.1, doi: 10.1109/CACWD.2004.1349111.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在遗传模拟退火搜索中引入小生境机制，保留不同候选解来求解几何约束。</p></details>
+</li>
       <li>
             <p>Ouyang Yingxiu, <strong>Min Tang</strong>, Lin Juncheng and Dong Jinxiang, WSCAD: a collaborative CAD system based on Web service, 8th International Conference on Computer Supported Cooperative Work in Design, Xiamen, China, 2004, pp. 272-277 Vol.1, doi: 10.1109/CACWD.2004.1349028.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>WSCAD 将协同设计功能组织为 Web 服务，支持不同地点的用户共同建模。</p></details>
+</li>
       <li>
             <p>Jian Li, Ruofeng Tong, <strong>Min Tang</strong> and Jinxiang Dong, WebService-based distributed feature library, 8th International Conference on Computer Supported Cooperative Work in Design, Xiamen, China, 2004, pp. 753-758.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过 Web 服务提供分布式特征库，让不同建模系统能够访问和复用设计特征。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Shang-ching Chou, Jin-Xiang Dong, Intersect offsets of parametric surfaces with branch analysis, CSCWD 2004, 723-726.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过分析交线的分支结构，研究如何追踪参数曲面的等距面之间的交线。</p></details>
+</li>
       <li>
             <p>JianZhen Lin, <strong>Min Tang</strong>, Jinxiang Dong, Cloth simulation based on local adaptive subdivision and merging, CSCWD 2004, 718-726.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在布料局部需要更多细节时细分网格，在细节需求降低时合并网格，动态调整模拟规模。</p></details>
+</li>
       <li>
             <p>Ming Fan, <strong>Min Tang</strong>, Jinxiang Dong, A review of real-time terrain rendering techniques, CSCWD 2004, 685-691.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>综述实时地形绘制技术，讨论大范围地形的细节表达与交互绘制效率。</p></details>
+</li>
       <li>
             <p>Hefu Shi, <strong>Min Tang</strong>, Shangching Chou, Jinxiang Dong, A grid computing integrated distributed CAD system, CSCWD 2004, 673-678.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把网格计算接入分布式 CAD 系统，使多台计算机能够共同承担设计计算任务。</p></details>
+</li>
       <li>
             <p>Ouyang, Yx., Tang, M., Lin, Jc. et al. Distributed collaborative CAD system based on Web Service. J. Zheijang Univ.-Sci. 5, 579–586 (2004). https: //doi.org/10.1631/jzus.2004.0579.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以 Web 服务连接分布式 CAD 系统中的不同功能，支持跨网络的协同设计。</p></details>
+</li>
       <li>
             <p>史何富， <strong>唐敏</strong>， 董金祥, 整合分布式计算技术的协同 CAD 系统, 计算机集成制造系统, 10 (4), 2004。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何把分布式计算资源与多人协同设计结合，组织 CAD 系统中的计算和数据交换。</p></details>
+</li>
       <li>
             <p>Ying-xiu, O., Min, T., Jun-cheng, L. et al. Intersections of two offset parametric surfaces based on topology analysis. J. Zheijang Univ.-Sci. 5, 259–268 (2004). https: //doi.org/10.1631/BF02841009.</p>
             <p>欧阳应秀, <strong>唐敏</strong>, 林军呈, 董金祥. Intersections of two offset parametric surfaces based on topology analysis. 浙江大学学报 (英文版)A 辑: 应用物理与工程. 2004 (3): 10-9.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>分析两张参数曲面的等距面相交时的拓扑关系，用于确定交线的连接方式。</p></details>
+</li>
       <li>
             <p>张小红, <strong>唐敏</strong>, 董金祥. 基于图像的非参数化采样印章生成. 计算机辅助设计与图形学学报. 2004; 16 (12): 1679-83.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>从图像样本中提取外观信息，通过非参数采样生成印章图案。</p></details>
+</li>
 
 </ol>
 <h3 id="2003">2003</h3>
 <ol>
    <li>
       <p>Xiaofeng Mi, <strong>Min Tang</strong>, Jinxiang Dong: A Feature Interface Model towards Distributed solid Modeling. Journal of Integrated Design and Process Science. 2003; 7 (2): 101-111. doi: 10.3233/2003-JID7-2_08.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>为分布式实体建模设计特征接口，用于在不同模块之间交换建模特征和操作信息。</p></details>
+</li>
    <li>
       <p>Sheng-Li, L., Min, T. &amp; Jin-Xiang, D. Solving geometric constraints with genetic simulated annealing algorithm. J. Zhejiang Univ. Sci. A 4, 532–541 (2003).</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将几何约束求解转化为优化问题，结合遗传算法与模拟退火搜索满足约束的几何配置。</p></details>
+</li>
    <li>
       <p>刘生礼， <strong>唐敏</strong>， 董金祥，遗传模拟退火算法在约束求解中的应用，中国图象图形学报，8 (8): 938-945, 2003。</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究遗传操作与退火过程如何配合，在多个候选配置中寻找满足约束的解。</p></details>
+</li>
    <li>
       <p>Xiaofeng M, Min T, Jianzhen L. An experience based virtual brush model [J]. Journal of Computer Research and Development. 2003; 40 (8): 1244-51.</p>
       <p>宓晓峰, <strong>唐敏</strong>, 林建贞, 董金祥. 基于经验的虚拟毛笔模型. 计算机研究与发展. 2003; 40 (8): 1244-51.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>根据实际用笔经验建立虚拟毛笔模型，模拟笔锋状态与笔画形状之间的关系。</p></details>
+</li>
    <li>
       <p>陈勇, <strong>唐敏</strong>, 童若锋, 董金祥. 基于遗传模拟退火算法的不规则多边形排样. 计算机辅助设计与图形学学报. 2003; 15 (5): 598-603.</p>
       <p>Yong C. Packing of polygons using genetic simulated annealing algorithm. Journal of Computer Aided Design and Computer Graphics. 2003; 15 (5): 598-603.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用遗传模拟退火调整不规则多边形的位置和朝向，在避免重叠的同时提高材料利用率。</p></details>
+</li>
    <li>
       <p>刘生礼, <strong>唐敏</strong>, 董金祥. 两种空间约束求解算法. 计算机辅助设计与图形学学报. 2003; 15 (8): 1021-9.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论两种求解空间几何约束的算法，用于确定三维对象之间满足约束的位置关系。</p></details>
+</li>
    <li>
       <p>欧阳应秀, <strong>唐敏</strong>, 林军呈, 董金祥. 基于 Web Service 的分布式协同 CAD 系统框架. 计算机辅助设计与图形学学报. 2003; 15 (11): 1409-14.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究基于 Web 服务的分布式协同设计，让分散部署的 CAD 功能通过网络相互调用。</p></details>
+</li>
    <li>
       <p><strong>唐敏</strong>, 林军呈, 宓晓峰, 董金祥. 一种等距曲面求交的新算法. 浙江大学学报: 工学版. 2003; 37 (4): 397-400.</p>
       <p>Tang M, Lin JC, Mi XF. A novel algorithm to intersect offsets of parametric surfaces. JOURNAL-ZHEJIANG UNIVERSITY ENGINEERING SCIENCE. 2003; 37 (4): 397-400.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何计算两张等距曲面的公共点集，并将其组织成相交曲线。</p></details>
+</li>
    <li>
       <p>林军呈, <strong>唐敏</strong>, 董金祥. 基于拓扑相似性的等距参数曲面求交算法. 软件学报. 2003; 14 (8): 1456-62.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用等距参数曲面求交问题中的拓扑相似性，确定和追踪交线。</p></details>
+</li>
    <li>
       <p>林军呈, <strong>唐敏</strong>, 董金祥. 运动曲面求交优化算法. 计算机辅助设计与图形学学报. 2003; 15 (7): 886-92.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>针对曲面发生运动时交线随之变化的问题，研究如何减少求交过程中的计算开销。</p></details>
+</li>
    <li>
       <p>何伟, <strong>唐敏</strong>, 董金祥, 何志均. 一种基于图分解的几何约束求解方法. 中国图象图形学报: A 辑. 2003; 8 (8): 926-31.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>用图描述几何元素及其约束关系，再将约束图分解成便于分别求解的子问题。</p></details>
+</li>
    <li>
       <p>林建贞, <strong>唐敏</strong>, 董金祥. 一种基于局部自适应细分的布料模拟的快速方法. 计算机应用. 2003 (z2): 297-301.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>仅在布料局部需要细化的区域增加网格分辨率，控制布料仿真的计算量。</p></details>
+</li>
    <li>
       <p><strong>唐敏</strong>, 董金祥. 一个基于异构型局域网的雕塑实体布尔操作并行算法，中国图象图形学报: A 辑. 2003; 8 (3): 292-298.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>把自由曲面实体的布尔运算拆分到异构局域网中的多台计算机上并行执行。</p></details>
+</li>
    <li>
       <p>宓晓峰, 陈雪颂, <strong>唐敏</strong>, 董金祥. 基于多重绘制模型的艺术绘制. 浙江大学学报: 工学版. 2003; 37 (6): 664-9.</p>
       <p>Mi XF, Chen XS, Tang M. Multi-pass model based artistic rendering. JOURNAL-ZHEJIANG UNIVERSITY ENGINEERING SCIENCE. 2003; 37 (6): 664-9.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将多种绘制模型用于同一艺术绘制过程，研究不同视觉表现方式的组合。</p></details>
+</li>
    <li>
       <p>柳浩, 宓晓峰, <strong>唐敏</strong>, 董金祥. 基于 NPR 技术的建筑 CAD 系统. 计算机应用研究. 2003; 20 (7): 58-60.</p>
-   </li>
+   <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在建筑 CAD 系统中引入非真实感绘制，使设计方案能够以风格化图形呈现。</p></details>
+</li>
 
 </ol>
 <h3 id="2002">2002</h3>
 <ol>
       <li>
             <p>Bi Chen, <strong>Min Tang</strong>, Jinxiang Dong, Geometric Constraint Solving For Parametric Conics. CSCWD 2002: 185-188.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究参数化圆锥曲线的几何约束，求取满足指定几何关系的曲线参数。</p></details>
+</li>
       <li>
             <p>Xiaofeng Mi, <strong>Min Tang</strong>, Jinxiang Dong, A Feature Interface Model towards Distributed Solid Modeling. CSCWD 2002: 220-227.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过统一的特征接口描述分布式实体建模操作，使不同节点能够交换设计信息。</p></details>
+</li>
       <li>
             <p>Shengli X, Min T, Jinxiang D. An improved genetic algorithm for TSP Problem [J]. Computer Engineering and Applications. 2002 Mar; 8: 58-60.</p>
             <p>谢胜利, <strong>唐敏</strong>, 董金祥. 求解 TSP 问题的一种改进的遗传算法. 计算机工程与应用. 2002; 38 (8): 58-60.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>改进遗传算法中的路线搜索过程，用于寻找遍历所有城市并返回起点的短路线。</p></details>
+</li>
       <li>
             <p>朱响斌，<strong>唐敏</strong>，董金祥，一种基于八叉树的三维实体内部可视化技术，中国图象图形学报，229-233, Vol. 7 (A), No. 3, Mar. 2002.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用八叉树递归划分三维实体占据的空间，为观察模型内部结构提供层次表示。</p></details>
+</li>
       <li>
             <p>A Solid Model Based Virtual Hairy Brush, Songhua Xu, <strong>Min Tang</strong>, Francis Lau, Yunhe Pan, Computer Graphics Forum (Proceedings of EUROGRAPHICS 2002), Vol. 21, No. 3, 299-308, 2002.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以实体模型描述虚拟毛笔的笔毫形态，使笔头几何变化能够反映在笔触中。</p></details>
+</li>
       <li>
             <p>Liangjun Zhang, <strong>Min Tang</strong>, Ruofeng Tong, Jinxiang Dong, A Feature-Based Collaborative CAD System. CSCWD 2002: 193-197.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以设计特征为协作单位，研究多位用户如何共同构造和修改 CAD 模型。</p></details>
+</li>
       <li>
             <p>Shengli Liu, <strong>Min Tang</strong>, Jinxiang Dong, A Spatial Constraint Template Problem. CSCWD 2002: 173-178.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何用模板表达可重复出现的空间约束关系，并据此确定几何配置。</p></details>
+</li>
       <li>
             <p>Yong Chen, <strong>Min Tang</strong>, Ruofeng Tong, Jinxiang Dong, A Model and Algorithm of Two-dimensional Optimum Layout in Blanking. CSCWD 2002: 210-215.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>建立冲裁下料的二维排样模型，研究如何在板材上安排零件以减少废料。</p></details>
+</li>
       <li>
             <p>Zhengming Ying, <strong>Min Tang</strong>, Jinxiang Dong, Soft Shadow Maps for Area Light by Area Approximation. Proceedings of Pacific Graphcs 2002: 442-443.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>近似估计面光源的可见面积，用阴影图表现从全影到亮区之间的半影过渡。</p></details>
+</li>
       <li>
             <p>Xiaofeng Mi, Jie Xu, <strong>Min Tang</strong>, Jinxiang Dong, The Droplet Virtual Brush for Chinese Calligraphic Character Modeling. WACV 2002: 330-334.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将 Droplet 虚拟毛笔用于汉字书法建模，研究笔锋运动与笔画轮廓的对应关系。</p></details>
+</li>
 
 </ol>
 <h3 id="2001">2001</h3>
 <ol>
       <li>
             <p>何利力，<strong>唐敏</strong>，董金祥，雕塑实体物性计算的分布式算法，计算机辅助设计与图形学学报，310-314，Vol. 13，No. 4，Apr.，2001。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将自由曲面实体的物性计算分配给多个计算节点，汇总各部分结果得到整体物性。</p></details>
+</li>
       <li>
             <p>A Visual Part Library – GS-PM, <strong>Min Tang</strong>, Xinyu Tang, Jinxiang Dong, Proceedings of CSCW2001, 203-206, 2001.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍可视化零件库 GS-PM，支持设计人员通过零件的图形表示浏览和选用已有模型。</p></details>
+</li>
       <li>
             <p>Parametric Modeling with User-defined Features, <strong>Min Tang</strong>, Ye Wen, Xiaofeng Mi, Jinxiang Dong, Proceedings of CSCW2001, 207-211, 2001.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>允许设计者定义可重复使用的建模特征，并通过调整参数生成不同的几何形状。</p></details>
+</li>
       <li>
             <p>AI Supported Computer-Generated Pen-and-Ink Illustration, Yan Gu, Songhua Xu, <strong>Min Tang</strong>, Jinxiang Dong, Proceedings of CSCW2001, 227-231, 2001.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何利用人工智能方法辅助生成钢笔画插图，通过线条组织表达物体形态。</p></details>
+</li>
       <li>
             <p>Collaborative Model for Concurrent Product Design, Peng Song, <strong>Min Tang</strong>, Jinxiang Dong, Proceedings of CSCW2001, 212-217, 2001.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>为并行产品设计建立协作模型，描述不同设计任务和参与者之间的配合关系。</p></details>
+</li>
       <li>
             <p>Volume Modelling in a Feature Based Product Modeling System, <strong>Min Tang</strong>, Chentao Yu, Jinxiang Dong, Proceedings of CSCW2001, 223-226, 2001.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在基于特征的产品造型系统中引入体元建模，用基本体及其组合描述产品几何。</p></details>
+</li>
 
 </ol>
 <h3 id="2000">2000</h3>
 <ol>
       <li>
             <p><strong>Min Tang</strong>, Jinxiang Dong, Robust Boolean Operation For Sculptured Model, High Technology Letters, Vol.6, No.1, 43-49, Jan, 2000. (2001年EI收录)</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究自由曲面实体在求并、求交和求差时如何可靠地生成结果模型。</p></details>
+</li>
       <li>
             <p>雕塑实体的精确求交算法，<strong>唐敏</strong>，董金祥，434-439，计算机学报，Vol. 23, No. 4, Apr. 2000。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>面向由自由曲面围成的实体，研究如何精确计算相交边界，为后续实体运算提供依据。</p></details>
+</li>
       <li>
             <p>退火遗传算法在曲面求交中的应用，<strong>唐敏</strong>，董金祥，1218-1226，计算机研究与发展，Vol.37, No.10, Oct., 2000，10.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>结合模拟退火与遗传算法，在曲面参数范围内搜索满足相交条件的点。</p></details>
+</li>
       <li>
             <p><strong>唐敏</strong>，董金祥，一种基于人工智能方法的曲面求交算法， 2000/12， 13（4），366-371，模式识别与人工智能。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将人工智能搜索方法用于曲面求交，求取同时位于两张曲面上的几何位置。</p></details>
+</li>
       <li>
             <p>Robust Boolean Operation fro Sculptured Models, Jian-Xin Ge, Shang-Ching Chou, <strong>Min Tang</strong>, Jin-Xiang Dong, Proceedings of CGIM2000, 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论自由曲面模型布尔运算的稳健性，关注相交与边界处理对结果实体的影响。</p></details>
+</li>
       <li>
             <p>Applying SAGA for Robust Surface/Surface Intersection, <strong>Min Tang</strong>, Jin-Xiang Dong, Jian-Xin Ge, Shang-Ching Chou, Proceedings of CGIM2000, 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用模拟退火遗传算法求解曲面之间的交点，关注复杂形状下求交的可靠性。</p></details>
+</li>
       <li>
             <p>An Accurate Modeler for Sculptured Solids: TigerSurf, <strong>Min Tang</strong>, Tong Yiying, Dong Jinxiang, 615-618, Proceedings of AMSMA '2000, Mar, 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍自由曲面实体造型系统 TigerSurf，侧重复杂曲面边界的精确表示和处理。</p></details>
+</li>
       <li>
             <p>A Distribute Algorithm for Mass Property Computation of Sculptured Solids, Dong Jinxiang，Wen Ye，<strong>Min Tang</strong>，484-487， Proceeding of AMSMA'2000, Mar, 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>对自由曲面实体的质量属性进行分布式计算，将不同计算节点的局部结果组合起来。</p></details>
+</li>
       <li>
             <p>Product Model Abstraction Based on Feature Analysis, Proceedings of AMSMA'2000, Mar, 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>通过分析构成产品的设计特征，区分主要结构与局部细节，形成简化的产品模型。</p></details>
+</li>
       <li>
             <p>一种基于图分解的几何约束求解方法，宋鹏，<strong>唐敏</strong>，董金祥，44-50，Chiagraph'2000 Proceedings, Sept, 2000, Hangzhou.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将几何约束系统表示为图，通过图分解把大规模约束求解拆成较小的任务。</p></details>
+</li>
       <li>
             <p>基于Web的分布式CAD系统体系结构，文晔，曾震宇，<strong>唐敏</strong>，董金祥，58-65，Chiagraph'2000 Proceedings, Sept, 2000, Hangzhou.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论 Web 环境下分布式 CAD 系统的总体架构，以及设计功能在网络中的组织方式。</p></details>
+</li>
       <li>
             <p>交互式的非相片真实感技术的综述，顾艳，<strong>唐敏</strong>，董金祥，94-101，Chiagraph'2000 Proceedings, Sept, 2000, Hangzhou.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>综述交互式非真实感绘制技术，关注用户操作如何影响画面的艺术表现。</p></details>
+</li>
       <li>
             <p>体元模型在特征造型中的应用，俞晨涛，<strong>唐敏</strong>，董金祥，9-11，计算机应用，Vol. 20, Suppl, Aug., 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何将体元及其组合用于特征造型，建立几何构造与设计特征之间的联系。</p></details>
+</li>
       <li>
             <p>A Unified Representation of User-defined Features, Wen Ye, Mi Xiaofeng, <strong>Min Tang</strong> and Dong Jinxiang, 169-173, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>为用户自定义特征建立统一表示，用于描述不同特征的参数及几何构成。</p></details>
+</li>
       <li>
             <p>Tang Xinyu, <strong>Min Tang</strong>, Dong Jinxiang, An Open Part Manage System Based on Feature, 371-374, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以设计特征为基础组织零件信息，构建支持扩展的零件管理系统。</p></details>
+</li>
       <li>
             <p>Song Peng, <strong>Min Tang</strong>, Dong Jinxiang, A Distributed Cooperative Environment for Part Design, 632-637, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>建立面向零件设计的分布式协作环境，使多位设计者能够共享零件数据并协同工作。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Dong Jinxiang, Model Abstraction by Feature Analysis, 641-643, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何依据特征分析结果抽取模型的主要几何结构，简化不必要的细节。</p></details>
+</li>
       <li>
             <p>Yu Chentao, <strong>Min Tang</strong>, Chen Deren, A Hybrid Product Modeling System Using Volume Modeling and Feature Modeling, 650-653, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将体元建模与特征建模结合，在产品模型中同时表达几何构造和设计含义。</p></details>
+</li>
       <li>
             <p>Zhu Xiangbin, <strong>Min Tang</strong>, Dong Jinxiang, A Fast Algorithm for Triangulating an Arbitrary Polygon, 654-659, CAID&amp;CD'2000 Proceedings, Nov, 2000, HongKong.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何把任意多边形区域快速划分为互不重叠的三角形。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Jinxiang Dong, Surface/Surface Intersection Using Simulated Annealing Genetic Algorithm, High Technology Letters, Vol. 6, No. 4, 39-45, Dec., 2000.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以两张曲面的参数为搜索变量，利用模拟退火遗传算法寻找曲面交线上的点。</p></details>
+</li>
 
 </ol>
 <h3 id="1999">1999 and before</h3>
@@ -763,58 +941,76 @@ Knowledge-Based Systems, 2026, 117315, ISSN 0950-7051, <a href="https://doi.org/
       <li>
             <p><strong>Min Tang</strong>, Research and Implementation of Key Technology in Geometric Kernel Based on Sculptured Model (in Chinese), PhD dissertation, Department of Computer Science, Zhejiang University, 1999.<a href="PhD-dissertation-TangMin.pdf">pdf</a></p>
             <p><strong>唐敏</strong>，基于雕塑实体的几何造型核心关键技术的研究与实现，博士论文，浙江大学计算机系，1999。<a href="PhD-dissertation-TangMin.pdf">pdf</a></p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>这篇博士学位论文围绕自由曲面实体造型，研究并实现几何内核中的关键算法。</p></details>
+</li>
       <li>
             <p><strong>唐敏</strong>，董金祥，李海龙，何志均，非正则精确模型的布尔操作，软件学报，Vol. 10, No. 12, 1291-1297, 1999。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究非正则精确模型的布尔运算，处理结果中可能出现的低维几何成分。</p></details>
+</li>
       <li>
             <p><strong>唐敏</strong>，董金祥，何志均，一个雕塑实体的布尔操作算法，计算机辅助设计与图形学学报，Vol. 11，No. 5, 459-463, 1999。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>面向自由曲面构成的实体，研究如何通过相交边界完成实体间的布尔组合。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Jinxiang Dong, Robust Boolean Operation for an Uniformed Representation of Wire-frame, Solid and Surface Models, Proceedings of 6th CAD&amp;CG, 941-947, Shanghai, China, Oct, 1999. (ISTP收录)</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>在线框、曲面与实体的统一表示下研究稳健的布尔运算，处理不同维度几何对象的组合。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Jianxing Ge, Jinxiang Dong, Ling Yu, Feature-based Hierarchy Spatial Index for Geometry Objects, Proceedings of 6th CAD&amp;CG, 948-951, Shanghai, China, Oct, 1999. (ISTP收录)</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>根据几何对象的特征建立分层空间索引，缩小空间查询时需要检查的对象范围。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Ye Wen, Zhenyu Zeng, A Product Modeling System Supporting Constraint Based Design Evolution, Proceedings of CAID&amp;CD'99, 407-412, Bangkok, Thailand, Nov, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>以约束记录产品各部分之间的设计关系，使模型在设计方案演变时能够随参数调整。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Jinxiang Dong, Robust Boolean Operation for an Uniformed Representation of Wire-frame, Solid and Surface Models, Proceedings of 6th CAD&amp;CG, 941-947, Shanghai, China, Oct, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论如何在同一几何表示中处理线框、曲面和实体之间的布尔运算。</p></details>
+</li>
       <li>
             <p><strong>Min Tang</strong>, Jianxing Ge, Jinxiang Dong, Ling Yu, Feature-based Hierarchy Spatial Index for Geometry Objects, Proceedings of 6th CAD&amp;CG, 948-951, Shanghai, China, Oct, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用特征信息组织多层空间索引，为几何对象的查找和定位提供支持。</p></details>
+</li>
       <li>
             <p>Yiying Tong, <strong>Min Tang</strong>, Jinxiang Dong, An Interference detection Algorithm for Sculptured Solids in Feautre-based Modeling System, Proceedings of CAID&amp;CD'99, 948-951, Bangkok, Thailand, Nov, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究特征建模过程中自由曲面实体之间的干涉检测，判断零件或局部特征是否占用相同空间。</p></details>
+</li>
       <li>
             <p>Ye Wen, Zhenyu Zeng, <strong>Min Tang</strong>, An Architecture of Web-based Distributed CAD System, Proceedings of CAID&amp;CD'99, 267-272, Bangkok, Thailand, Nov, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>提出基于 Web 的分布式 CAD 架构，组织网络环境中的模型访问和设计计算。</p></details>
+</li>
       <li>
             <p>Zhenyu Zeng, Ye Wen, <strong>Min Tang</strong>, Reuse of model in design-by-features modeling system, Proceedings of CAID&amp;CD'99, 198-203, Bangkok, Thailand, Nov, 1999.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在基于特征的设计系统中复用已有模型，减少对相同结构的重复建模。</p></details>
+</li>
       <li>
             <p><strong>唐敏</strong>，董金祥, 一个基于特征的薄板造型系统--ZD-SHEET, CIMS'98，1998。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍面向薄板零件的 ZD-SHEET 系统，通过设计特征组织薄板几何及其建模操作。</p></details>
+</li>
       <li>
             <p>李海龙，董金祥，<strong>唐敏</strong>，具有欠约束求解能力的图结构求解方法，计算机研究与发展，Vol.34, 增刊，1997年10月, pp.220-224。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>利用图结构处理未被约束完全确定的几何问题，识别仍可自由变化的部分。</p></details>
+</li>
       <li>
             <p>王勇, <strong>唐敏</strong>, 葛建新, 董金祥. 拉伸类特征的高效实现. 计算机工程与应用. 1997; 33 (12): 32-5.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究如何在特征造型系统中高效构造由截面沿指定方向拉伸形成的几何体。</p></details>
+</li>
       <li>
             <p>Hailong Li, Jinxiang Dong, <strong>Min Tang</strong>, A Product Modeling System Supporting Feature-Based, Parametric Design, International Conference on Manufacturing Automation (ICMA '97), Hong Kong, April, 1997.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>将特征表示与参数化设计结合，使设计者可以通过修改参数调整产品的几何结构。</p></details>
+</li>
       <li>
             <p><strong>唐敏</strong>, 董金祥, 面向对象的Motif类库--OML, 计算机工程增刊, 1996。</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>介绍面向对象的 Motif 类库 OML，用类封装图形用户界面组件及其操作。</p></details>
+</li>
       <li>
             <p>Hailong Li, Jinxiang Dong, <strong>Min Tang</strong>, Zhijun He, A schema of developing feature based modeling systems, International Conference on Intelligent Manufacturing, Wuhan, China, SPIE, June, 1995, pp.76-80.</p>
-      </li>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>讨论基于特征的造型系统如何组织建模功能，以及如何把设计特征映射到几何操作。</p></details>
+</li>
       <li>
             <p>孙泉, <strong>唐敏</strong>, 轮廓线到实体拉伸算法的实现, 计算机学会年会论文, 1995。</p>
-      </li></ol>
+      <details lang="zh-CN" class="intro"><summary>中文简介</summary><p>研究从平面轮廓沿给定方向拉伸生成三维实体的算法实现，涉及侧面与端面的构造。</p></details>
+</li></ol>
 <script src="files/papers.js"></script>
 </main>
 <footer>© Min Tang · <a href="https://github.com/min-tang">GitHub</a></footer>
