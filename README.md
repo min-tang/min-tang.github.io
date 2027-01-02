@@ -16,7 +16,9 @@ Professor, College of Artificial Intelligence, Zhejiang University<br>
 
 ## Research interests
 
-I work on solid modeling, collision detection and handling, cloth simulation, and GPU acceleration. My group studies how to make geometric computation and physical simulation faster and more reliable.
+My research spans computer graphics and computer-aided design (CAD). My longstanding interests include continuous collision detection and contact handling. In cloth modeling, I develop physics-based simulation methods and neural networks that predict how cloth deforms.
+
+My group also develops parallel GPU algorithms for large-scale constrained Delaunay triangulation, computing distances between 3D meshes, and extracting mid-surfaces from thin-walled parts. In our recent work on intelligent CAD, we explore how AI agents can generate and repair parametric CAD programs while preserving design intent.
 
 ## News
 

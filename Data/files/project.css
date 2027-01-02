@@ -9,3 +9,7 @@ table { max-width: 100%; }
   td { min-width: 6rem; }
   font[size="+4"], font[size="7"], font[size="6"] { font-size: 1.65rem; }
 }
+
+.intro { margin-bottom: 1.25rem; font: 1rem/1.7 system-ui, sans-serif; }
+.intro summary { cursor: pointer; color: #95ddff; }
+.intro p { max-width: 46rem; margin: .5rem 0; }
